@@ -70,6 +70,5 @@ def main() -> None:
         print(f"OK      {url}  ({len(text)} chars) -> {path}")
         time.sleep(1.5)   # be polite to the university server
 
-
 if __name__ == "__main__":
     main()
