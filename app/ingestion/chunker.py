@@ -4,7 +4,7 @@ from pathlib import Path
 RAW_DIR = Path("data/raw")
 OUT_FILE = Path("data/processed/chunks.json")
 
-MAX_CHARS = 800      # upper size of a normal chunk
+MAX_CHARS = 500      # upper size of a normal chunk
 MIN_CHARS = 60       # drop fragments shorter than this (buttons, stray labels)
 
 # Paragraphs that carry no knowledge (buttons, carousel labels)
@@ -14,10 +14,16 @@ DROP_PARAGRAPHS = {
     "check admission status", "read all news", "skip to main content",
 }
 
-# Header cells of the UTME table, which are replaced by labelled sentences
+# Header cells and heading lines of the UTME table page. Row data is rebuilt
+# as labelled sentences, so these add only noise.
 TABLE_HEADER_CELLS = {
     "#", "faculty / college", "programme", "core utme subjects",
     "utme options", "o'level core", "o'level options", "cut-off",
+    "university releases minimum utme cut-off marks for 2026/2027 admissions",
+    "custech \u2013 2024/2025 post utme entry requirements",
+    "custech - 2024/2025 post utme entry requirements",
+    "2026/2027 post utme entry requirements",
+    "utme & o'level subject combinations | approved cut-off marks",
 }
 
 # Per-page rules, matched against the end of the URL.
@@ -88,15 +94,16 @@ def row_to_sentence(row: list[str]) -> str:
     faculty, programme, core, options, ol_core, ol_options, cutoff = row
 
     def clean(v: str) -> str:
-        return "none" if v.strip() in ("—", "-", "–") else v.strip()
+        return "none" if v.strip() in ("\u2014", "-", "\u2013") else v.strip()
 
+    # Programme name and cut-off come first so they dominate the embedding
     return (
-        f"2026/2027 admission requirements for {programme} ({faculty}). "
+        f"{programme}: minimum UTME cut-off mark is {cutoff}. "
+        f"Admission requirements for {programme} at CUSTECH ({faculty}), 2026/2027. "
         f"Core UTME subjects: {clean(core)}. "
         f"UTME options: {clean(options)}. "
         f"O'Level core subjects: {clean(ol_core)}. "
-        f"O'Level options: {clean(ol_options)}. "
-        f"Minimum UTME cut-off mark: {cutoff}."
+        f"O'Level options: {clean(ol_options)}."
     )
 
 

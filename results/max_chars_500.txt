@@ -1,0 +1,32 @@
+﻿rank 1     top1=0.681  q01  What is the UTME cut-off mark for Software Engineering?
+rank 1     top1=0.602  q02  What is the cut-off mark for Medicine and Surgery?
+rank 2     top1=0.549  q03  What subjects do I need to study Computer Science?
+           top result was: custech-edu-ng-university-releases-minimum-utme-cut-off-marks-for-2026-2027-admissions-row49
+rank 1     top1=0.629  q04  What is the UTME cut-off for Law?
+rank 1     top1=0.614  q05  What is the cut-off for Nursing Science?
+rank 1     top1=0.786  q06  When is the late registration deadline?
+rank 1     top1=0.755  q07  When do fresh students resume?
+rank 1     top1=0.468  q08  How much is the late registration fee?
+rank 1     top1=0.750  q09  When does the second semester start?
+rank 1     top1=0.526  q10  When is the matriculation ceremony?
+rank 1     top1=0.591  q11  Who is the Bursar?
+rank 1     top1=0.581  q12  Who is the Registrar?
+rank 1     top1=0.642  q13  Who is the Vice-Chancellor?
+rank 1     top1=0.628  q14  How do I check my admission status?
+rank 2     top1=0.457  q15  When was the bill establishing CUSTECH passed?
+           top result was: custech-edu-ng-the-birth-of-a-vision-text17
+MISS       top1=0.621  q16  What is the mission of CUSTECH?
+           top result was: custech-edu-ng-the-birth-of-a-vision-text17
+rank 1     top1=0.560  q17  Does meeting the cut-off mark guarantee admission?
+no-answer  top1=0.371  n01  How much is the school fee for 100 level?
+no-answer  top1=0.332  n02  How much is the hostel fee?
+no-answer  top1=0.583  n03  What courses does a 200 level Computer Science student take?
+
+Answerable questions: 17
+  hit@1: 14/17 = 82%
+  hit@3: 16/17 = 94%
+  hit@5: 16/17 = 94%
+
+Lowest top-1 score on answerable questions: 0.457
+Highest top-1 score on unanswerable questions: 0.583
+If the second number is higher, a score threshold alone can't tell them apart.
