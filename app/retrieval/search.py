@@ -35,7 +35,7 @@ def dense_hits(query: str, n: int) -> list[dict]:
     res = collection.query(query_texts=[query], n_results=n)
     return [
         {"chunk_id": i, "text": d, "url": m["url"], "status": m["status"],
-         "score": round(1 - dist, 3)}
+         "fetched_at": m["fetched_at"], "score": round(1 - dist, 3)}
         for i, d, m, dist in zip(
             res["ids"][0], res["documents"][0], res["metadatas"][0], res["distances"][0]
         )
@@ -48,7 +48,8 @@ def keyword_hits(query: str, n: int) -> list[dict]:
     order = sorted(range(len(chunks)), key=lambda i: scores[i], reverse=True)[:n]
     return [
         {"chunk_id": chunks[i]["chunk_id"], "text": chunks[i]["text"],
-         "url": chunks[i]["url"], "status": chunks[i]["status"], "score": 0.0}
+         "url": chunks[i]["url"], "status": chunks[i]["status"],
+         "fetched_at": chunks[i]["fetched_at"], "score": 0.0}
         for i in order if scores[i] > 0
     ]
 
