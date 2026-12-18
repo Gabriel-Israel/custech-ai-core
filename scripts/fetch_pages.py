@@ -28,6 +28,9 @@ NOISE_TAGS = ["script", "style", "nav", "header", "footer", "form", "noscript", 
 NOISE_HINTS = ["menu", "header", "footer", "sidebar", "breadcrumb", "navigation", "navbar"]
 MAX_NOISE_CHARS = 2000   # a bigger element is probably a page wrapper, so keep it
 
+# Never remove an element whose class/id also contains one of these words
+KEEP_HINTS = ["note", "notice", "content", "article", "entry"]
+
 # Lines containing any of these are dropped so credentials never enter the knowledge base
 BLOCKED_PHRASES = ["default password", "password:"]
 
@@ -45,8 +48,11 @@ def strip_noise(soup: BeautifulSoup, use_hints: bool = True) -> None:
         if not attrs or tag.name in ("html", "body"):
             continue
         label = " ".join(attrs.get("class", [])) + " " + (attrs.get("id") or "")
-        if not any(hint in label.lower() for hint in NOISE_HINTS):
+        low = label.lower()
+        if not any(hint in low for hint in NOISE_HINTS):
             continue
+        if any(keep in low for keep in KEEP_HINTS):
+            continue   # e.g. 'footer-note' holds real content
         if len(tag.get_text(strip=True)) > MAX_NOISE_CHARS:
             continue   # too big to be a menu, likely wraps the real content
         tag.decompose()
