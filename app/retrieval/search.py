@@ -9,6 +9,7 @@ from app.retrieval.index import CHUNKS_FILE, COLLECTION, get_client
 
 POOL = 30      # candidates taken from each search before merging
 RRF_K = 60     # standard constant for reciprocal rank fusion
+RESERVE = 2    # top results of each search that are always kept near the top
 
 STOPWORDS = {
     "a", "an", "the", "is", "are", "was", "were", "of", "to", "in", "on", "for",
@@ -61,7 +62,10 @@ def fuse(result_lists: list[list[dict]]) -> list[dict]:
             fused[h["chunk_id"]] = fused.get(h["chunk_id"], 0) + 1 / (RRF_K + rank)
             if h["chunk_id"] not in best or h["score"] > best[h["chunk_id"]]["score"]:
                 best[h["chunk_id"]] = h
-    return [best[i] for i in sorted(fused, key=fused.get, reverse=True)]
+    order = sorted(fused, key=fused.get, reverse=True)
+    protected = {h["chunk_id"] for hits in result_lists for h in hits[:RESERVE]}
+    order = [i for i in order if i in protected] + [i for i in order if i not in protected]
+    return [best[i] for i in order]
 
 
 def search(query: str, n_results: int = 4, mode: str = "hybrid") -> list[dict]:
