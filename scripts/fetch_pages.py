@@ -23,16 +23,40 @@ OUT_DIR = Path("data/raw")
 HEADERS = {"User-Agent": "CUSTECH-AI-Core-Student-Project/0.1 (academic research)"}
 NOISE_TAGS = ["script", "style", "nav", "header", "footer", "form", "noscript", "iframe", "svg"]
 
+# Elements whose class or id contains one of these words are treated as page furniture,
+# but only if they are small (see MAX_NOISE_CHARS)
+NOISE_HINTS = ["menu", "header", "footer", "sidebar", "breadcrumb", "navigation", "navbar"]
+MAX_NOISE_CHARS = 2000   # a bigger element is probably a page wrapper, so keep it
+
 # Lines containing any of these are dropped so credentials never enter the knowledge base
 BLOCKED_PHRASES = ["default password", "password:"]
 
+MIN_PAGE_CHARS = 200   # if cleaning leaves less than this, something went wrong
+MAX_ATTEMPTS = 3
 
-def clean_text(html: str) -> tuple[str, str]:
-    soup = BeautifulSoup(html, "lxml")
-    title = soup.title.get_text(strip=True) if soup.title else ""
+
+def strip_noise(soup: BeautifulSoup, use_hints: bool = True) -> None:
     for tag in soup(NOISE_TAGS):
         tag.decompose()
-    root = soup.find("main") or soup.find("article") or soup.body or soup
+    if not use_hints:
+        return
+    for tag in soup.find_all(True):
+        attrs = getattr(tag, "attrs", None)   # None if a parent was already removed
+        if not attrs or tag.name in ("html", "body"):
+            continue
+        label = " ".join(attrs.get("class", [])) + " " + (attrs.get("id") or "")
+        if not any(hint in label.lower() for hint in NOISE_HINTS):
+            continue
+        if len(tag.get_text(strip=True)) > MAX_NOISE_CHARS:
+            continue   # too big to be a menu, likely wraps the real content
+        tag.decompose()
+
+
+def extract_text(html: str, use_hints: bool) -> tuple[str, str]:
+    soup = BeautifulSoup(html, "lxml")
+    title = soup.title.get_text(strip=True) if soup.title else ""
+    strip_noise(soup, use_hints)
+    root = soup.body or soup
     text = root.get_text(separator="\n")
     text = re.sub(r"\n\s*\n+", "\n\n", text)   # collapse blank lines
     lines = [
@@ -44,6 +68,27 @@ def clean_text(html: str) -> tuple[str, str]:
     return title, text
 
 
+def clean_text(html: str) -> tuple[str, str, bool]:
+    """Returns (title, text, used_fallback)."""
+    title, text = extract_text(html, use_hints=True)
+    if len(text) >= MIN_PAGE_CHARS:
+        return title, text, False
+    title, text = extract_text(html, use_hints=False)
+    return title, text, True
+
+
+def fetch(url: str) -> str | None:
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        try:
+            resp = requests.get(url, headers=HEADERS, timeout=30)
+            resp.raise_for_status()
+            return resp.text
+        except requests.RequestException as e:
+            print(f"RETRY   {url}  attempt {attempt}/{MAX_ATTEMPTS} ({type(e).__name__})")
+            time.sleep(3 * attempt)
+    return None
+
+
 def slugify(url: str) -> str:
     slug = re.sub(r"https?://", "", url).strip("/")
     return re.sub(r"[^a-zA-Z0-9]+", "-", slug).strip("-")[:100] or "home"
@@ -52,13 +97,15 @@ def slugify(url: str) -> str:
 def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     for url in URLS:
-        try:
-            resp = requests.get(url, headers=HEADERS, timeout=20)
-            resp.raise_for_status()
-        except requests.RequestException as e:
-            print(f"FAILED  {url}  ({e})")
+        html = fetch(url)
+        if html is None:
+            print(f"FAILED  {url}")
             continue
-        title, text = clean_text(resp.text)
+        title, text, used_fallback = clean_text(html)
+        if used_fallback:
+            print(f"FALLBACK {url}  (class filter removed too much; used tag filter only)")
+        if len(text) < MIN_PAGE_CHARS:
+            print(f"WARNING {url}  only {len(text)} chars after cleaning")
         record = {
             "url": url,
             "title": title,
@@ -69,6 +116,7 @@ def main() -> None:
         path.write_text(json.dumps(record, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"OK      {url}  ({len(text)} chars) -> {path}")
         time.sleep(1.5)   # be polite to the university server
+
 
 if __name__ == "__main__":
     main()
