@@ -23,6 +23,8 @@ def is_hit(hit: dict, q: dict) -> bool:
 
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
+    mode = "dense" if "--dense" in sys.argv else "hybrid"
+    print(f"Mode: {mode}\n")
     questions = json.loads(QUESTIONS_FILE.read_text(encoding="utf-8"))
 
     ranks: list[int | None] = []
@@ -30,7 +32,7 @@ def main() -> None:
     unanswerable_top1: list[float] = []
 
     for q in questions:
-        hits = search(q["question"], n_results=TOP_K)
+        hits = search(q["question"], n_results=TOP_K, mode=mode)
         top1 = hits[0]["score"]
 
         if not q.get("contains"):
