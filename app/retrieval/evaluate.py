@@ -8,8 +8,13 @@ QUESTIONS_FILE = Path("tests/questions.json")
 TOP_K = 5
 
 
+def squash(s: str) -> str:
+    """Lowercase and collapse all whitespace, so line breaks don't break matching."""
+    return " ".join(s.lower().split())
+
+
 def is_hit(hit: dict, q: dict) -> bool:
-    if q["contains"].lower() not in hit["text"].lower():
+    if squash(q["contains"]) not in squash(hit["text"]):
         return False
     if q.get("url") and hit["url"] != q["url"]:
         return False
