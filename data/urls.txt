@@ -8,3 +8,13 @@ https://custech.edu.ng/vice-chancellor/
 https://custech.edu.ng/registrar/
 https://custech.edu.ng/bursar/
 https://eportal.custech.edu.ng/
+# batch 2: departments
+https://custech.edu.ng/faculty-of-engineering/electrical-and-electronics/
+https://custech.edu.ng/faculty-of-engineering/civil-engineering/
+https://custech.edu.ng/faculty-of-engineering/chemical-engineering/
+https://custech.edu.ng/faculty-of-engineering/computer-engineering/
+https://custech.edu.ng/faculty-of-engineering/mining-engineering/
+https://custech.edu.ng/environmental-science-faculty/geography-department/
+# batch 2: offices
+https://custech.edu.ng/university-librarian/
+https://custech.edu.ng/directorate-of-research-innovation-and-development-drid/
