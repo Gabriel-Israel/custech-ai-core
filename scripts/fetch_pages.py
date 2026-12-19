@@ -7,17 +7,15 @@ from pathlib import Path
 import requests
 from bs4 import BeautifulSoup
 
-URLS = [
-    "https://custech.edu.ng/",
-    "https://custech.edu.ng/the-birth-of-a-vision/",
-    "https://custech.edu.ng/university-releases-minimum-utme-cut-off-marks-for-2026-2027-admissions/",
-    "https://custech.edu.ng/2026-2027-academic-calendar/",
-    "https://custech.edu.ng/adjusted-2026-2027-academic-calendar/",
-    "https://custech.edu.ng/vice-chancellor/",
-    "https://custech.edu.ng/registrar/",
-    "https://custech.edu.ng/bursar/",
-    "https://eportal.custech.edu.ng/",
-]
+URLS_FILE = Path("data/urls.txt")
+
+
+def load_urls() -> list[str]:
+    lines = URLS_FILE.read_text(encoding="utf-8-sig").splitlines()
+    return [ln.strip() for ln in lines if ln.strip() and not ln.strip().startswith("#")]
+
+
+URLS = load_urls()
 
 OUT_DIR = Path("data/raw")
 HEADERS = {"User-Agent": "CUSTECH-AI-Core-Student-Project/0.1 (academic research)"}
