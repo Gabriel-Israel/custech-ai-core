@@ -18,5 +18,13 @@
   {"id": "q17", "question": "Does meeting the cut-off mark guarantee admission?", "contains": "does not automatically guarantee admission"},
   {"id": "n01", "question": "How much is the school fee for 100 level?", "contains": null},
   {"id": "n02", "question": "How much is the hostel fee?", "contains": null},
-  {"id": "n03", "question": "What courses does a 200 level Computer Science student take?", "contains": null}
+  {"id": "n03", "question": "What courses does a 200 level Computer Science student take?", "contains": null},
+  {"id": "q18", "question": "Who is the Head of Department of Electrical and Electronics Engineering?", "contains": "Salawu Nathaniel"},
+  {"id": "q19", "question": "What are the direct entry requirements for Electrical and Electronics Engineering?", "contains": "relevant science subjects at the GCE Advanced Level"},
+  {"id": "q20", "question": "What CGPA do I need for inter-university transfer into Electrical and Electronics Engineering?", "contains": "minimum CGPA of 3.0"},
+  {"id": "q21", "question": "What is the address of CUSTECH?", "contains": "Okene Lokoja Express Road"},
+  {"id": "n04", "question": "How much is the acceptance fee?", "contains": null},
+  {"id": "q22", "question": "Who is the University Librarian?", "contains": "Helen Chris-Israel"},
+  {"id": "q23", "question": "What is the email address of the University Library?", "contains": "library@custech.edu.ng"}
 ]
+

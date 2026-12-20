@@ -35,6 +35,9 @@ BLOCKED_PHRASES = ["default password", "password:"]
 MIN_PAGE_CHARS = 200   # if cleaning leaves less than this, something went wrong
 MAX_ATTEMPTS = 3
 
+# On this site the menu ends with this line. If the filters missed the menu, cut it off.
+MENU_END_MARKER = "Check Latest News"
+MENU_MAX_POSITION = 3000   # the marker only counts if it appears this early in the text
 
 def strip_noise(soup: BeautifulSoup, use_hints: bool = True) -> None:
     for tag in soup(NOISE_TAGS):
@@ -69,6 +72,9 @@ def extract_text(html: str, use_hints: bool) -> tuple[str, str]:
     ]
     text = "\n".join(lines)
     text = re.sub(r"[ \t]+", " ", text).strip()
+    idx = text.find(MENU_END_MARKER)
+    if 0 <= idx < MENU_MAX_POSITION:   # the filters missed the site menu, so cut it off
+        text = text[idx + len(MENU_END_MARKER):].strip()
     return title, text
 
 

@@ -3,7 +3,7 @@ from pathlib import Path
 
 RAW_DIR = Path("data/raw")
 OUT_FILE = Path("data/processed/chunks.json")
-
+MANUAL_DIR = Path("data/manual")   # hand-collected facts, tracked in Git
 MAX_CHARS = 500      # upper size of a normal chunk
 MIN_CHARS = 60       # drop fragments shorter than this (buttons, stray labels)
 
@@ -112,7 +112,7 @@ def main() -> None:
     all_chunks = []
     seen = set()
 
-    for path in sorted(RAW_DIR.glob("*.json")):
+    for path in sorted(list(RAW_DIR.glob("*.json")) + list(MANUAL_DIR.glob("*.json"))):
         page = json.loads(path.read_text(encoding="utf-8"))
         text = page["text"]
 
