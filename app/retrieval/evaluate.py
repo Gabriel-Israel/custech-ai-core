@@ -14,7 +14,8 @@ def squash(s: str) -> str:
 
 
 def is_hit(hit: dict, q: dict) -> bool:
-    if squash(q["contains"]) not in squash(hit["text"]):
+    wanted = q["contains"] if isinstance(q["contains"], list) else [q["contains"]]
+    if not any(squash(w) in squash(hit["text"]) for w in wanted):
         return False
     if q.get("url") and hit["url"] != q["url"]:
         return False
