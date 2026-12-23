@@ -71,6 +71,53 @@ def split_long(p: str, limit: int = MAX_PARA) -> list[str]:
     return parts
 
 
+LIST_ITEM_RE = re.compile(r"^(•|\d{1,2}\.\s|[a-z]\.\s|[ivx]{1,4}\.\s)")
+LIST_LIMIT = 650   # characters per list chunk, including the repeated lead-in sentence
+
+
+def pack_list(lead: str, items: list[str]) -> list[str]:
+    """Keep a list with its introducing sentence; repeat that sentence in every piece."""
+    pieces: list[list[str]] = []
+    cur: list[str] = []
+    size = len(lead)
+    for item in items:
+        if cur and size + len(item) + 1 > LIST_LIMIT:
+            pieces.append(cur)
+            cur, size = [], len(lead)
+        cur.append(item)
+        size += len(item) + 1
+    if cur:
+        pieces.append(cur)
+    return [lead + "\n" + "\n".join(piece) for piece in pieces]
+
+
+def attach_lists(paras: list[str]) -> list[str]:
+    out: list[str] = []
+    i = 0
+    while i < len(paras):
+        is_lead = (
+            i + 1 < len(paras)
+            and not LIST_ITEM_RE.match(paras[i])
+            and LIST_ITEM_RE.match(paras[i + 1])
+        )
+        if not is_lead:
+            out.append(paras[i])
+            i += 1
+            continue
+        j = i + 1
+        items = []
+        while j < len(paras) and LIST_ITEM_RE.match(paras[j]):
+            items.append(paras[j])
+            j += 1
+        lead = paras[i]
+        if len(lead) > 300:
+            out.append(lead)   # keep the full paragraph once
+            lead = re.split(r"(?<=[.;:])\s+", lead)[-1]   # repeat only its last sentence
+        out.extend(pack_list(lead, items))
+        i = j
+    return out
+
+
 def to_paragraphs(lines: list[str]) -> list[str]:
     """The PDF has hard line breaks and no blank lines, so rebuild paragraphs."""
     paras: list[str] = []
@@ -92,11 +139,8 @@ def to_paragraphs(lines: list[str]) -> list[str]:
         cur.append(ln)
     flush()
 
-    out: list[str] = []
-    for p in paras:
-        out.extend(split_long(p))
-    return out
-
+    split = [piece for p in paras for piece in split_long(p)]
+    return attach_lists(split)
 
 def main() -> None:
     reader = PdfReader(str(PDF_PATH))
