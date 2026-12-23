@@ -30,6 +30,7 @@ TABLE_HEADER_CELLS = {
 # start_at: keep only the text from this marker onward
 # status / note: stored on each chunk, and the note is written into the chunk text
 PAGE_RULES = {
+    "student-handbook-2025.pdf": {"status": "handbook-2025", "note": ""},    
     "/2026-2027-academic-calendar": {
         "start_at": "CUSTECH Releases 2026/2027 Academic Calendar",
         "status": "original-partly-superseded",

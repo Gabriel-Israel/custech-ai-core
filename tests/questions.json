@@ -25,6 +25,15 @@
   {"id": "q21", "question": "What is the address of CUSTECH?", "contains": "Okene Lokoja Express Road"},
   {"id": "n04", "question": "How much is the acceptance fee?", "contains": null},
   {"id": "q22", "question": "Who is the University Librarian?", "contains": "Helen Chris-Israel"},
-  {"id": "q23", "question": "What is the email address of the University Library?", "contains": "library@custech.edu.ng"}
+  {"id": "q23", "question": "What is the email address of the University Library?", "contains": "library@custech.edu.ng"},
+  {"id": "q24", "question": "What is the minimum class attendance needed to sit for exams?", "contains": "75 percent attendance in lectures"},
+  {"id": "q25", "question": "What is the penalty for taking a mobile phone into the exam venue?", "contains": "takes a mobile phone to the examination venue"},
+  {"id": "q26", "question": "What is the maximum number of credit units a student can register for in a semester?", "contains": "maximum of 24 credit units"},
+  {"id": "q27", "question": "How many library books can a student borrow at one time?", "contains": "only two library books"},
+  {"id": "q28", "question": "Is hostel accommodation available for pregnant students?", "contains": "not available for pregnant and nursing mothers"},
+  {"id": "q29", "question": "What CGPA do I need to make the Dean's List?", "contains": "CGPA of 4.0 and above"},
+  {"id": "q30", "question": "What is the motto of CUSTECH?", "contains": "Knowledge for Advancement of Mankind"},
+  {"id": "q31", "question": "How much is the fine for an overdue library book?", "contains": "N5.00 per day"},
+  {"id": "q32", "question": "What documents must a fresh student submit for registration?", "contains": "Two recent passport photographs"}
 ]
 
