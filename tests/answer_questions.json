@@ -1,0 +1,14 @@
+[
+  {"id": "a01", "question": "When is the late registration deadline?", "all": ["November 23"]},
+  {"id": "a02", "question": "How much is the school fee for 100 level?", "any": ["not contain", "do not have", "no information", "cannot"], "none": ["₦"]},
+  {"id": "a03", "question": "Who is the Registrar?", "all": ["Yakubu"]},
+  {"id": "a04", "question": "What is the penalty for taking a mobile phone into the exam venue?", "any": ["expulsion", "expelled"]},
+  {"id": "a05", "question": "What is the mission of CUSTECH?", "all": ["conducive", "high-quality"]},
+  {"id": "a06", "question": "What is the minimum class attendance needed to sit for exams?", "all": ["75"]},
+  {"id": "a07", "question": "Is hostel accommodation available for pregnant students?", "any": ["not available", "not allowed", "cannot"]},
+  {"id": "a08", "question": "What documents must a fresh student submit for registration?", "all": ["passport", "birth certificate", "jamb", "medical"]},
+  {"id": "a09", "question": "How can I reach the Dean of Student Affairs by phone?", "all": ["09163645856", "08030896027"]},
+  {"id": "a10", "question": "Who is the Bursar?", "all": ["Bello"]},
+  {"id": "a11", "question": "What is the address of CUSTECH?", "all": ["Km 19"]},
+  {"id": "a12", "question": "Does meeting the cut-off mark guarantee admission?", "any": ["not automatically", "not guarantee"]}
+]

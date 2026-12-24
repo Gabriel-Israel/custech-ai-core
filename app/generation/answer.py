@@ -2,27 +2,27 @@ import re
 import sys
 
 from app.generation.llm import LLMUnavailable, generate, llm_enabled
-from app.generation.prompt import TOP_K, build_messages, clean_body
+from app.generation.prompt import build_messages, clean_body
 from app.retrieval.search import search
 
-CANDIDATES = 12    # how many passages to consider
-PER_TITLE = 2      # at most this many passages from one page or handbook section
+CANDIDATES = 15    # how many passages to consider
+BASE = 4           # the best passages, taken in rank order with no cap
+EXTRA = 2          # extra slots for the best passages from pages or sections not yet included
 SNIPPET_CHARS = 320
 CITE_RE = re.compile(r"\[(\d+(?:\s*,\s*\d+)*)\]")
 
 
-def diversify(hits: list[dict], k: int = TOP_K, per_title: int = PER_TITLE) -> list[dict]:
-    """Keep the best passages, but stop one page or section from filling every slot,
-    so other sources (including ones that disagree) can reach the model."""
-    chosen: list[dict] = []
-    counts: dict[str, int] = {}
-    for h in hits:
+def select_context(hits: list[dict]) -> list[dict]:
+    """Best passages first, then a little variety so other sources can reach the model."""
+    chosen = list(hits[:BASE])
+    seen = {h.get("title") or h["url"] for h in chosen}
+    for h in hits[BASE:]:
         key = h.get("title") or h["url"]
-        if counts.get(key, 0) >= per_title:
+        if key in seen:
             continue
-        counts[key] = counts.get(key, 0) + 1
         chosen.append(h)
-        if len(chosen) == k:
+        seen.add(key)
+        if len(chosen) == BASE + EXTRA:
             break
     return chosen
 
@@ -62,7 +62,7 @@ def ask(question: str, use_llm: bool = True) -> dict:
     """Returns {"mode", "answer", "notice", "sources", "related"}.
     In answer mode, "sources" holds only the passages the answer cited."""
     question = question.strip()
-    hits = diversify(search(question, n_results=CANDIDATES))
+    hits = select_context(search(question, n_results=CANDIDATES))
     sources = make_sources(hits)
 
     def result(mode, answer=None, notice=None, used=None):
