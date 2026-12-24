@@ -1,0 +1,96 @@
+=== a01 [OK] When is the late registration deadline?
+According to the adjusted calendar, late registration runs from Saturday, November 14th to Monday, November 23rd, 2026, with a statutory late registration fee of ₦10,000 [1]. (The original calendar had different dates of November 1st to November 10th, 2026, but the adjusted dates apply) [2].
+
+- Late registration period: Saturday, November 14th to Monday, November 23rd, 2026 [1]
+- Late registration fee: ₦10,000 [1][2]
+- Original calendar dates (superseded): November 1st to November 10th, 2026 [2]
+
+Please confirm this date and fee with the official office.
+Cited: [1] Adjusted 2026/2027 Academic Calendar – Confluence University of Science & Technology; [2] 2026/2027 Academic Calendar(New and Adjusted) – Confluence University of Science & Technology
+
+=== a02 [OK] How much is the school fee for 100 level?
+The provided sources do not contain information about the school fee for 100 level. Please check the official portal (https://eportal.custech.edu.ng/) or website (https://custech.edu.ng/), or contact the relevant office.
+Cited: (none)
+
+=== a03 [OK] Who is the Registrar?
+The Registrar of CUSTECH is Mrs. Glory Ojochogu Yakubu [1].
+
+- Second Substantive Registrar [1]
+- Chief Administrative Officer and Secretary to the University Governing Council, Senate, Congregation, and Convocation [5]
+Cited: [1] Registrar – Confluence University of Science & Technology; [5] CUSTECH Student Handbook 2025: 3.2.5 The Registrar (p. 8)
+
+=== a04 [OK] What is the penalty for taking a mobile phone into the exam venue?
+The penalty for taking a mobile phone to the examination venue is expulsion [3].
+
+- Source: CUSTECH Student Handbook 2025: 5.1.11 Examination Misconduct And Penalties (p. 16-17) [3].
+Cited: [3] CUSTECH Student Handbook 2025: 5.1.11 Examination Misconduct And Penalties (p. 16-17)
+
+=== a05 [REVIEW] What is the mission of CUSTECH?
+The mission of CUSTECH is to provide a most conducive teaching and learning environment that robustly supports teachers and learners in cultivating critical thinking, knowledge discovery, and strategic values for intellectual development [1][2][3].
+
+- Provide a conducive teaching and learning environment that supports critical thinking and knowledge discovery, application, preservation, and exchange [1][2][3].
+- Promote strategic values for the intellectual development of humanity and the nation [1][2][3].
+- Produce graduates that are self-dependent, highly employable, and exhibit ethical behavior in their professional practice [2].
+- Inculcate leadership qualities and excellence in service into students [2].
+- Provide students with knowledge, skills, and confidence consistent with an ever-changing world [3].
+- Imbibe a culture of inquisition that encourages scholarship and life-long learning in students [3].
+Cited: [1][2][3] CUSTECH Student Handbook 2025: 2.6 MISSION OF THE UNIVERSITY (p. 4)
+Checks: missing 'high-quality'
+
+=== a06 [OK] What is the minimum class attendance needed to sit for exams?
+The minimum class attendance required to sit for a semester examination is 75 percent in lectures [1][2].
+
+- Minimum of 75 percent attendance in lectures [1][2]
+- 100 percent participation in practical classes, laboratory exercises, class assignments, SWEP, SIWES and field work [1]
+Cited: [1] CUSTECH Student Handbook 2025: 5.1.1 Attendance (p. 12); [2] CUSTECH Student Handbook 2025: 5.2.6 Adding/Dropping Course(s) (p. 22)
+
+=== a07 [OK] Is hostel accommodation available for pregnant students?
+No, hostel accommodations are not available for pregnant students [1].
+
+- Details: According to CUSTECH Student Handbook 2025, Section 7.6.3, Hostel Accommodation for Pregnant And Nursing Mothers (p. 38), hostel accommodations are not available for pregnant and nursing mothers [1].
+Cited: [1] CUSTECH Student Handbook 2025: 7.6.3 Hostel Accommodation for Pregnant And Nursing Mothers (p. 38)
+
+=== a08 [OK] What documents must a fresh student submit for registration?
+Fresh students are required to tender their original documents for sighting and submit three copies of their photocopies, along with other specified items [1][3].
+
+- Letter of admission into the University, printed from Confluence University of Science and Technology, Osara website [3]
+- Letter of admission printed from the JAMB website [3]
+- UTME result slip [3]
+- Academic credential(s)/certificate(s) or online printout results from the website of the examination bodies (WAEC, NECO & NABTEB) [3]
+- Appropriate Scratch Card for the online verification of O'Level results [3]
+- Birth Certificate or Statutory Declaration of Age [3]
+- Two recent passport photographs [1]
+- Online payment receipts for prescribed charges [1]
+- Certificate of confirmation as an indigene of your Local Government Council [1]
+- Letter of attestation of good character from the student's Parent/Guardian/Sponsor [1]
+- Presentation of certificate of medical fitness from a reputable hospital [1]
+
+Source: CUSTECH Student Handbook 2025: 4.2.1 Registration Procedures (p. 9) [1][3].
+Cited: [1][3] CUSTECH Student Handbook 2025: 4.2.1 Registration Procedures (p. 9)
+
+=== a09 [OK] How can I reach the Dean of Student Affairs by phone?
+You can reach the Dean of Student Affairs by phone using the numbers 09163645856 or 08030896027 [2]. 
+
+- Dean of Student Affairs Office phone numbers: 09163645856 or 08030896027 [2], [3].
+
+Please confirm these contact details with the official office.
+Cited: [2] CUSTECH contact details (collected by hand from the website and the student handbook); [3] CUSTECH Student Handbook 2025: 6.6 THE SECURITY SERVICES UNIT (p. 30)
+
+=== a10 [OK] Who is the Bursar?
+The Bursar of CUSTECH is Mr. Emmanuel Ajayi Bello, who serves as the second substantive Bursar [1]. 
+
+- Title: Second Substantive Bursar [1]
+- Qualifications: BSc., MBA, MSc, ACA, ACTI, FCNA, FCAI [1][3]
+- Email: bursar@custech.edu.ng [3]
+- Note: The Student Handbook 2025 notes that leadership listings in the handbook may be out of date and that the university website may list different people [5].
+Cited: [1][3] Bursar – Confluence University of Science & Technology; [5] CUSTECH Student Handbook 2025: University leadership listed in the handbook (p. ix-xiv)
+
+=== a11 [OK] What is the address of CUSTECH?
+The address of CUSTECH is Km 19, Okene-Lokoja Road, Osara, Adavi LGA, Kogi State [1].
+Cited: [1] CUSTECH contact details (collected by hand from the website and the student handbook)
+
+=== a12 [OK] Does meeting the cut-off mark guarantee admission?
+No, meeting the minimum required score does not automatically guarantee admission [1].
+
+- Programme quota, carrying capacity, and admission policies may also affect admission chances [1].
+Cited: [1] University Releases Minimum UTME Cut-Off Marks for 2026/2027 Admissions – Confluence University of Science & Technology
