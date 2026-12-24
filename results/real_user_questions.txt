@@ -1,0 +1,61 @@
+﻿Mode: hybrid
+
+rank 1     top1=0.682  q01  What is the UTME cut-off mark for Software Engineering?
+rank 1     top1=0.534  q02  What is the cut-off mark for Medicine and Surgery?
+rank 2     top1=0.400  q03  What subjects do I need to study Computer Science?
+           top result was: custech-edu-ng-university-releases-minimum-utme-cut-off-marks-for-2026-2027-admissions-row49
+rank 1     top1=0.596  q04  What is the UTME cut-off for Law?
+rank 1     top1=0.594  q05  What is the cut-off for Nursing Science?
+rank 1     top1=0.638  q06  When is the late registration deadline?
+rank 1     top1=0.660  q07  When do fresh students resume?
+rank 2     top1=0.472  q08  How much is the late registration fee?
+           top result was: student-handbook-2025-031-text2
+rank 1     top1=0.675  q09  When does the second semester start?
+rank 4     top1=0.628  q10  When is the matriculation ceremony?
+           top result was: student-handbook-2025-035-text0
+rank 1     top1=0.631  q11  Who is the Bursar?
+rank 1     top1=0.648  q12  Who is the Registrar?
+rank 3     top1=0.690  q13  Who is the Vice-Chancellor?
+           top result was: student-handbook-2025-024-text0
+rank 1     top1=0.452  q14  How do I check my admission status?
+rank 1     top1=0.420  q15  When was the bill establishing CUSTECH passed?
+rank 1     top1=0.579  q16  What is the mission of CUSTECH?
+rank 1     top1=0.539  q17  Does meeting the cut-off mark guarantee admission?
+no-answer  top1=0.428  n01  How much is the school fee for 100 level?
+no-answer  top1=0.349  n02  How much is the hostel fee?
+no-answer  top1=0.438  n03  What courses does a 200 level Computer Science student take?
+rank 1     top1=0.614  q18  Who is the Head of Department of Electrical and Electronics Engineering?
+rank 1     top1=0.692  q19  What are the direct entry requirements for Electrical and Electronics Engineering?
+rank 1     top1=0.759  q20  What CGPA do I need for inter-university transfer into Electrical and Electronics Engineering?
+rank 1     top1=0.529  q21  What is the address of CUSTECH?
+no-answer  top1=0.388  n04  How much is the acceptance fee?
+rank 1     top1=0.695  q22  Who is the University Librarian?
+rank 3     top1=0.511  q23  What is the email address of the University Library?
+           top result was: student-handbook-2025-097-text0
+rank 1     top1=0.589  q24  What is the minimum class attendance needed to sit for exams?
+rank 3     top1=0.489  q25  What is the penalty for taking a mobile phone into the exam venue?
+           top result was: student-handbook-2025-061-text5
+rank 1     top1=0.737  q26  What is the maximum number of credit units a student can register for in a semester?
+rank 1     top1=0.702  q27  How many library books can a student borrow at one time?
+rank 1     top1=0.709  q28  Is hostel accommodation available for pregnant students?
+rank 1     top1=0.793  q29  What CGPA do I need to make the Dean's List?
+rank 1     top1=0.689  q30  What is the motto of CUSTECH?
+rank 1     top1=0.476  q31  How much is the fine for an overdue library book?
+rank 1     top1=0.670  q32  What documents must a fresh student submit for registration?
+rank 3     top1=0.490  q33  What is the phone number of the Dean of Students' Affairs office?
+           top result was: student-handbook-2025-101-text1
+rank 2     top1=0.486  q34  How can I reach the Dean of Student Affairs by phone?
+           top result was: student-handbook-2025-102-text0
+MISS       top1=0.521  q35  How was the name CUSTECH coined?
+           top result was: student-handbook-2025-032-text1
+rank 1     top1=0.632  q36  What is the CUSTECH anthem?
+rank 1     top1=0.650  q37  What is CUSTECH national anthem?
+
+Answerable questions: 37
+  hit@1: 28/37 = 76%
+  hit@3: 35/37 = 95%
+  hit@5: 36/37 = 97%
+
+Lowest top-1 score on answerable questions: 0.400
+Highest top-1 score on unanswerable questions: 0.438
+If the second number is higher, a score threshold alone can't tell them apart.

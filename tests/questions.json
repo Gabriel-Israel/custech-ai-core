@@ -36,6 +36,9 @@
   {"id": "q31", "question": "How much is the fine for an overdue library book?", "contains": "N5.00 per day"},
   {"id": "q32", "question": "What documents must a fresh student submit for registration?", "contains": "Two recent passport photographs"},
   {"id": "q33", "question": "What is the phone number of the Dean of Students' Affairs office?", "contains": "09163645856"},
-  {"id": "q34", "question": "How can I reach the Dean of Student Affairs by phone?", "contains": "08030896027"}
+  {"id": "q34", "question": "How can I reach the Dean of Student Affairs by phone?", "contains": "08030896027"},
+  {"id": "q35", "question": "How was the name CUSTECH coined?", "contains": "confluence of two major rivers"},
+  {"id": "q36", "question": "What is the CUSTECH anthem?", "contains": "page viii"},
+  {"id": "q37", "question": "What is CUSTECH national anthem?", "contains": "National Anthem on page vii"}
 ]
 
