@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CUSTECH Bot</title>
+    <style>
+      :root {
+        --green: #1f6f4a;
+        --bg: #f4f6f5;
+        --card: #fff;
+        --text: #1c2421;
+        --muted: #5d6a64;
+        --line: #dde3df;
+        --warn: #fff6dd;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family:
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+      header {
+        background: var(--green);
+        color: #fff;
+        padding: 14px 18px;
+      }
+      header h1 {
+        margin: 0;
+        font-size: 1.15rem;
+      }
+      header p {
+        margin: 4px 0 0;
+        font-size: 0.85rem;
+        opacity: 0.9;
+      }
+      main {
+        flex: 1;
+        width: 100%;
+        max-width: 820px;
+        margin: 0 auto;
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      #chat {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .msg {
+        max-width: 92%;
+        padding: 10px 14px;
+        border-radius: 14px;
+        line-height: 1.45;
+      }
+      .user {
+        align-self: flex-end;
+        background: var(--green);
+        color: #fff;
+        border-bottom-right-radius: 4px;
+      }
+      .bot {
+        align-self: flex-start;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-bottom-left-radius: 4px;
+      }
+      .answer {
+        white-space: pre-wrap;
+        margin: 0;
+      }
+      .notice {
+        background: var(--warn);
+        border: 1px solid #ecd98f;
+        border-radius: 8px;
+        padding: 8px 10px;
+        margin-bottom: 8px;
+        font-size: 0.9rem;
+      }
+      .sources {
+        margin-top: 10px;
+        padding-top: 8px;
+        border-top: 1px solid var(--line);
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+      .sources h4 {
+        margin: 0 0 4px;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+      }
+      .sources ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+      .sources li {
+        margin: 3px 0;
+      }
+      .sources a {
+        color: var(--green);
+      }
+      .tag {
+        font-size: 0.75rem;
+        background: #eef3f0;
+        border-radius: 6px;
+        padding: 1px 6px;
+        margin-left: 4px;
+      }
+      .snippet {
+        display: block;
+        color: var(--muted);
+        font-size: 0.8rem;
+        margin-top: 2px;
+      }
+      details {
+        margin-top: 6px;
+      }
+      summary {
+        cursor: pointer;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .chip {
+        border: 1px solid var(--line);
+        background: var(--card);
+        border-radius: 999px;
+        padding: 6px 12px;
+        font-size: 0.85rem;
+        cursor: pointer;
+      }
+      .chip:hover {
+        border-color: var(--green);
+      }
+      form {
+        position: sticky;
+        bottom: 0;
+        background: var(--bg);
+        padding: 8px 0 4px;
+        display: flex;
+        gap: 8px;
+      }
+      input[type="text"] {
+        flex: 1;
+        padding: 12px 14px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        font-size: 1rem;
+      }
+      button.send {
+        background: var(--green);
+        color: #fff;
+        border: 0;
+        border-radius: 10px;
+        padding: 0 18px;
+        font-size: 1rem;
+        cursor: pointer;
+      }
+      button.send:disabled {
+        opacity: 0.5;
+        cursor: default;
+      }
+      footer {
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.78rem;
+        padding: 8px 16px 14px;
+      }
+      .feedback {
+        margin-top: 8px;
+        font-size: 0.85rem;
+        color: var(--muted);
+        display: flex;
+        gap: 6px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .feedback .fb {
+        border: 1px solid var(--line);
+        background: var(--card);
+        border-radius: 8px;
+        padding: 3px 10px;
+        cursor: pointer;
+        font-size: 0.9rem;
+      }
+      .feedback input {
+        flex: 1;
+        min-width: 160px;
+        padding: 6px 8px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        font-size: 0.85rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>CUSTECH Bot</h1>
+      <p>
+        Ask about admissions, registration, rules and services at Confluence
+        University of Science and Technology, Osara.
+      </p>
+    </header>
+
+    <main>
+      <div id="chat">
+        <div class="msg bot">
+          <p class="answer">
+            Hello! I answer from official CUSTECH sources: the university
+            website and the Student Handbook. Try one of the questions below, or
+            ask your own.
+          </p>
+        </div>
+      </div>
+      <div class="chips" id="chips"></div>
+      <form id="form" autocomplete="off">
+        <input
+          type="text"
+          id="q"
+          placeholder="Type your question..."
+          maxlength="500"
+          aria-label="Your question"
+        />
+        <button class="send" id="send" type="submit">Ask</button>
+      </form>
+    </main>
+
+    <footer>
+      CUSTECH Bot is an information tool, not an official source of decisions or
+      policy. Confirm important details with the relevant office. Please don't
+      type personal information such as passwords or ID numbers.
+    </footer>
+
+    <script>
+      const chat = document.getElementById("chat");
+      const form = document.getElementById("form");
+      const input = document.getElementById("q");
+      const sendBtn = document.getElementById("send");
+
+      const SUGGESTIONS = [
+        "When is the late registration deadline?",
+        "What documents must a fresh student submit for registration?",
+        "Is hostel accommodation available for pregnant students?",
+        "How can I reach the Dean of Student Affairs by phone?",
+      ];
+
+      function el(tag, className, text) {
+        const e = document.createElement(tag);
+        if (className) e.className = className;
+        if (text !== undefined) e.textContent = text;
+        return e;
+      }
+
+      function addMessage(role, content) {
+        const box = el("div", "msg " + role);
+        if (typeof content === "string")
+          box.appendChild(el("p", "answer", content));
+        else box.appendChild(content);
+        chat.appendChild(box);
+        box.scrollIntoView({ behavior: "smooth", block: "end" });
+        return box;
+      }
+
+      function sourceList(groups, withSnippet) {
+        const ul = el("ul");
+        groups.forEach((g) => {
+          const li = el("li");
+          const nums = g.numbers.map((n) => "[" + n + "]").join("") + " ";
+          li.appendChild(document.createTextNode(nums));
+          if (/^https?:\/\//.test(g.url)) {
+            const a = el("a", null, g.title);
+            a.href = g.url;
+            a.target = "_blank";
+            a.rel = "noopener";
+            li.appendChild(a);
+          } else {
+            li.appendChild(document.createTextNode(g.title));
+          }
+          if (g.read_on) li.appendChild(el("span", "tag", "read " + g.read_on));
+          if (withSnippet && g.snippet)
+            li.appendChild(el("span", "snippet", g.snippet));
+          ul.appendChild(li);
+        });
+        return ul;
+      }
+      function sendFeedback(id, rating, comment) {
+        fetch("/api/feedback", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ id, rating, comment }),
+        }).catch(() => {});
+      }
+
+      function feedbackWidget(id) {
+        const wrap = el("div", "feedback");
+        wrap.appendChild(el("span", null, "Was this helpful?"));
+        const up = el("button", "fb", "\uD83D\uDC4D");
+        const down = el("button", "fb", "\uD83D\uDC4E");
+        up.type = "button";
+        up.title = "Helpful";
+        down.type = "button";
+        down.title = "Not helpful";
+        wrap.appendChild(up);
+        wrap.appendChild(down);
+
+        const done = () =>
+          wrap.replaceChildren(el("span", null, "Thanks for the feedback."));
+        up.addEventListener("click", () => {
+          sendFeedback(id, "up", "");
+          done();
+        });
+        down.addEventListener("click", () => {
+          wrap.replaceChildren();
+          const note = el("input");
+          note.type = "text";
+          note.maxLength = 300;
+          note.placeholder = "What was wrong or missing? (optional)";
+          const send = el("button", "fb", "Send");
+          send.type = "button";
+          send.addEventListener("click", () => {
+            sendFeedback(id, "down", note.value);
+            done();
+          });
+          wrap.appendChild(note);
+          wrap.appendChild(send);
+          note.focus();
+        });
+        return wrap;
+      }
+      function renderResult(box, data) {
+        box.replaceChildren();
+        if (data.notice) box.appendChild(el("div", "notice", data.notice));
+
+        if (data.answer) {
+          box.appendChild(el("p", "answer", data.answer));
+        } else {
+          box.appendChild(
+            el(
+              "p",
+              "answer",
+              "Here are the most relevant passages from the official sources:",
+            ),
+          );
+        }
+
+        if (data.sources.length) {
+          const s = el("div", "sources");
+          s.appendChild(el("h4", null, data.answer ? "Sources" : "Passages"));
+          s.appendChild(sourceList(data.sources, !data.answer));
+          box.appendChild(s);
+        }
+        if (data.related && data.related.length) {
+          const d = el("details");
+          d.appendChild(
+            el(
+              "summary",
+              null,
+              "Other passages searched (" + data.related.length + ")",
+            ),
+          );
+          d.appendChild(sourceList(data.related, true));
+          box.appendChild(d);
+        }
+        if (data.id) box.appendChild(feedbackWidget(data.id));
+      }
+
+      async function askQuestion(question) {
+        question = question.trim();
+        if (question.length < 2) return;
+        addMessage("user", question);
+        const pending = addMessage("bot", "Searching the official sources...");
+        sendBtn.disabled = true;
+        try {
+          const res = await fetch("/api/ask", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ question }),
+          });
+          if (!res.ok) {
+            const err = await res.json().catch(() => ({}));
+            const detail = Array.isArray(err.detail)
+              ? "Please type a question (2 to 500 characters)."
+              : err.detail;
+            throw new Error(
+              detail || "Something went wrong. Please try again.",
+            );
+          }
+          renderResult(pending, await res.json());
+        } catch (e) {
+          pending.replaceChildren(
+            el("p", "answer", e.message || "Could not reach the server."),
+          );
+        } finally {
+          sendBtn.disabled = false;
+          input.focus();
+        }
+      }
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const q = input.value;
+        input.value = "";
+        askQuestion(q);
+      });
+
+      const chips = document.getElementById("chips");
+      SUGGESTIONS.forEach((s) => {
+        const b = el("button", "chip", s);
+        b.type = "button";
+        b.addEventListener("click", () => askQuestion(s));
+        chips.appendChild(b);
+      });
+    </script>
+  </body>
+</html>
