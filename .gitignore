@@ -6,3 +6,5 @@ chroma_db/
 data/raw/
 .vscode/
 .DS_Storedata/pdfs/
+data/pdfs/
+logs/
