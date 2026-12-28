@@ -17,5 +17,10 @@
   {"id": "a16", "question": "How much is the school fee for 100 level?", "any": ["which programme", "what programme", "your programme", "the programme"], "none": ["\u20a6"]},
   {"id": "a17", "question": "What courses does a 200 level Software Engineering student take in the first semester?", "all": ["SWE231", "CSC231", "IFT231", "MTH231"]},
   {"id": "a18", "question": "What is the total credit load for Cyber Security 300 level first semester?", "all": ["18"]},
-  {"id": "a19", "question": "Which semester is Machine Learning taken in Software Engineering?", "all": ["400", "first"]}
+  {"id": "a19", "question": "Which semester is Machine Learning taken in Software Engineering?", "all": ["400", "first"]},
+  {"id": "a20", "question": "What are all the examination offences during the exam and their penalties?", "all": ["5 marks", "expulsion", "cancellation", "suspension"]},
+  {"id": "a21", "question": "What is the penalty for talking to another student during an exam?", "all": ["5 marks"]},
+  {"id": "a22", "question": "What is the dress code for male students?", "all": ["beard", "haircut", "dreadlock"]},
+  {"id": "a23", "question": "List all the hostel rules and regulations", "all": ["9am", "cooking", "weapon"]},
+  {"id": "a24", "question": "Recite the matriculation oath", "all": ["secret society", "So help me God"]}  
 ]

@@ -7,7 +7,7 @@ load_dotenv()
 
 PROVIDER = os.getenv("LLM_PROVIDER", "gemini").strip().lower()   # "gemini" or "none"
 MODEL = os.getenv("GEMINI_MODEL", "").strip()
-MAX_OUTPUT_TOKENS = 1024
+MAX_OUTPUT_TOKENS = 4096
 TRIES = 3
 
 
