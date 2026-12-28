@@ -16,6 +16,334 @@
     "status": "current"
   },
   {
+    "chunk_id": "computing-curriculum-2025-2026-00-text0",
+    "text": "The curriculum document in the knowledge base is the 2025-2026 undergraduate curriculum of the Faculty of Computing and Informatics. It covers five departments: Computer Science, Cyber Security Science, Software Engineering, Information Technology, and Library and Information Science, with the course list for each level (100 to 400) and semester. Course lists for other faculties are not available yet.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: what it covers",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-csc-100-first-text0",
+    "text": "Computer Science (BSc), 100 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC131 Introduction to Computing Sciences (3 units)\nCUST-CSC132 Introduction to Front-End Web Development (2 units)\nGST131 Communication in English (2 units)\nMTH131 Elementary Mathematics I (2 units)\nCUST-MTH132 Elementary Mathematics III (2 units)\nPHY131 General Physics I (2 units)\nPHY133 General Physics Practical I (1 units)\nSTA131 Descriptive Statistics (3 units)\nTotal credit units as printed in the curriculum: 17.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Computer Science 100 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-csc-100-second-text0",
+    "text": "Computer Science (BSc), 100 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC141 Problem Solving (3 units)\nGST141 Nigerian Peoples and Culture (2 units)\nMTH141 Elementary Mathematics II (2 units)\nPHY141 General Physics II (2 units)\nPHY143 General Physics Practical II (1 units)\nCUS-CSC142 Fundamentals of Data Science (3 units)\nCUS-STA141 Probability I (2 units)\nCUS-SWE142 Introduction to Software Fundamentals (2 units)\nCUS-GST142 Leadership Skills (1 units)\nTotal credit units as printed in the curriculum: 18.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Computer Science 100 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-csc-200-first-text0",
+    "text": "Computer Science (BSc), 200 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC231 Computer Programming I (3 units)\nCSC235 Discrete Structures (2 units)\nCUS-CSC237 Computing Mini-Project (3 units)\nENT231 Entrepreneurship and Innovation (2 units)\nIFT231 Digital Logic Design (2 units)\nIFT232 Computer Architecture and Organization (2 units)\nSWE231 Introduction to Software Engineering (2 units)\nCYB233 Introduction to Cybersecurity and Strategy (2 units)\nMTH231 Mathematical Methods I (2 units)\nTotal credit units as printed in the curriculum: 20.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Computer Science 200 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-csc-200-second-text0",
+    "text": "Computer Science (BSc), 200 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC241 Computer Programming II (3 units)\nCYB244 System Analysis and Design (3 units)\nGST241 Philosophy, Logic and Human Existence (2 units)\nIFT241 Human-Computer Interface (2 units)\nMTH241 Elementary Differential Equations (2 units)\nCUS-CYB241 Introduction to Networking (2 units)\nCUS-SWE241 Introduction to Generative AI (2 units)\nTotal credit units as printed in the curriculum: 16.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Computer Science 200 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-csc-300-first-text0",
+    "text": "Computer Science (BSc), 300 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC331 Data Structures (3 units)\nCSC332 Artificial Intelligence (2 units)\nCSC335 Data Communication System and Network (3 units)\nCUS-CSC333 Object-Oriented Programming (2 units)\nSWS331 SIWES (3 units)\nIFT332 Web Application Development using Content Management System (2 units)\nCYB233 Introduction to Cybersecurity and Strategy (2 units)\nTotal credit units as printed in the curriculum: 17.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Computer Science 300 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-csc-300-second-text0",
+    "text": "Computer Science (BSc), 300 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC341 Operating System (3 units)\nCSC342 Computer Science Innovation and New Technologies (2 units)\nCSC343 Data Management I (3 units)\nIFT341 Mobile Applications Development (2 units)\nIFT342 Web Application Development (2 units)\nCYB344 Information and Big Data Security (2 units)\nSWE344 Software Testing and Quality Assurance (2 units)\nGST342 Peace and Conflict Resolution (2 units)\nENT342 Venture Creation (2 units)\nTotal credit units as printed in the curriculum: 20.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Computer Science 300 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-csc-400-first-text0",
+    "text": "Computer Science (BSc), 400 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCurriculum label in the document: CCMAS.\nCompulsory courses:\nCSC431 Algorithm and Complexity Analysis (2 units)\nIFT431 Project Management (2 units)\nCSC433 Research Methodology and Technical Report Writing (3 units)\nCUS-CSC435 Advanced Python Programming (2 units)\nCUS-CSC436 Data Management II (3 units)\nCUS-SWE435 Machine Learning (2 units)\nSWS431 SIWES (3 units)\nElectives: 2 credit units required. Elective courses:\nCUS-CSC434 Distributed Computing Systems (2 units)\nCUS-SWE434 Open-Source Software Development and Application (2 units)\nTotal credit units as printed in the curriculum: 19.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Computer Science 400 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-csc-400-second-text0",
+    "text": "Computer Science (BSc), 400 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCurriculum label in the document: CCMAS.\nCompulsory courses:\nCSC442 Ethics and Legal Issues in Computer Science (2 units)\nCSC447 Project I (3 units)\nCSC448 Project II (3 units)\nCUS-SWE442 Cloud Computing and DevOps (3 units)\nCUS-CSC441 Computer System Performance Evaluation (3 units)\nElectives: 4 credit units required. Elective courses:\nIFT442 System Integration and Architecture (2 units)\nIFT443 Wireless Communication and Networking (2 units)\nCUS-CSC437 Modeling and Simulation (2 units)\nTotal credit units as printed in the curriculum: 18.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Computer Science 400 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-cyb-100-first-text0",
+    "text": "Cyber Security Science (BSc), 100 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC131 Introduction to Computing Sciences (3 units)\nCUST-CSC132 Introduction Front-End Web Development (2 units)\nGST131 Communication in English (2 units)\nMTH131 Elementary Mathematics I (2 units)\nCUST-MTH132 Elementary Mathematics III (2 units)\nPHY131 General Physics I (2 units)\nPHY133 General Physics Practical I (1 units)\nSTA131 Descriptive Statistics (3 units)\nCUST-CYB132 Fundamentals of Cyber Security (2 units)\nTotal credit units as printed in the curriculum: 19.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Cyber Security Science 100 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-cyb-100-second-text0",
+    "text": "Cyber Security Science (BSc), 100 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC141 Problem Solving (3 units)\nGST141 Nigerian People and Culture (2 units)\nMTH141 Elementary Mathematics II (2 units)\nPHY141 General Physics II (2 units)\nPHY143 General Physics Practical II (1 units)\nSTA141 Probability I (2 units)\nCUST-CSC142 Fundamental of Data Science (3 units)\nCUST-SWE142 Introduction to Software Fundamentals (2 units)\nCUST-GST142 Leadership Skills (1 units)\nTotal credit units as printed in the curriculum: 18.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Cyber Security Science 100 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-cyb-200-first-text0",
+    "text": "Cyber Security Science (BSc), 200 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC231 Computer Programming I (3 units)\nCYB233 Introduction to Cyber Security and Strategy (2 units)\nENT231 Entrepreneurship and Innovation (2 units)\nSWE231 Introduction to Software Engineering (2 units)\nCSC235 Discrete Structures (2 units)\nIFT232 Computer Architecture and Organization (2 units)\nCUST-CSC237 Computing Mini-Project (3 units)\nCUST-CYB231 Cybersecurity in Business and Industry (2 units)\nCUST-CYB232 Introduction to Digital Forensics (2 units)\nTotal credit units as printed in the curriculum: 20.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Cyber Security Science 200 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-cyb-200-second-text0",
+    "text": "Cyber Security Science (BSc), 200 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC241 Computer Programming II (3 units)\nCYB243 Cyber Crime, Law and Counter measure (2 units)\nCYB244 System Analysis and Design (3 units)\nGST241 Philosophy, logic and Human Existence (2 units)\nCUST-CYB241 Introduction to Networking (2 units)\nCUST-CYB242 Systems and Network Administration (2 units)\nCUST-CYB246 Enterprise and Perimeter Security (2 units)\nCUST-CYB245 Information Security Policy (2 units)\nTotal credit units as printed in the curriculum: 18.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Cyber Security Science 200 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-cyb-300-first-text0",
+    "text": "Cyber Security Science (BSc), 300 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC332 Artificial Intelligence (2 units)\nCYB331 Cryptography Techniques, Algorithms and Applications I (2 units)\nCYB333 Cybersecurity Risks Analysis, Challenges and Mitigation (2 units)\nCYB335 Digital Forensic and Investigation Methods (2 units)\nSWS311 SIWES (12 Weeks) (3 units)\nCSC331 Data Structure (3 units)\nCUST-CYB332 Mobile Security (2 units)\nElectives: 2 credit units required. Elective courses:\nCUST-CYB334 Threat, Exploits and Countermeasure (2 units)\nTotal credit units as printed in the curriculum: 18.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Cyber Security Science 300 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-cyb-300-second-text0",
+    "text": "Cyber Security Science (BSc), 300 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCYB342 Biometrics Security (2 units)\nCYB343 Cybersecurity Innovation and New Technologies (2 units)\nCYB344 Information and Big Data Security (2 units)\nENT341 Venture Creation (2 units)\nGST341 Peace and Conflict Resolution (2 units)\nCUST-CYB341 Systems Security (3 units)\nCUST-CYB345 Cryptography Techniques, Algorithms and Applications II (2 units)\nCUST-CYB347 Network Security Concepts (3 units)\nElectives: 2 credit units required. Elective courses:\nCUST-CYB346 Database Security (2 units)\nTotal credit units as printed in the curriculum: 20.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Cyber Security Science 300 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-cyb-400-first-text0",
+    "text": "Cyber Security Science (BSc), 400 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCurriculum label in the document: CCMAS.\nCompulsory courses:\nCSC439 Research Methodology and Technical Report Writing (3 units)\nCYB431 Systems Vulnerability Assessment and Testing (2 units)\nCYB433 Cyber Threat Intelligence and Cyber Conflict (2 units)\nSWS411 SIWES (12 WEEKS) (3 units)\nCUST-CYB432 IoT and System Security (3 units)\nCUST-CYB434 Enterprise Cybersecurity (3 units)\nElectives: 2 credit units required. Elective courses:\nCUST-CYB435 Risk Management in Information System (2 units)\nCUST-CYB436 Emerging Trends in Cybersecurity (2 units)\nTotal credit units as printed in the curriculum: 18.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Cyber Security Science 400 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-cyb-400-second-text0",
+    "text": "Cyber Security Science (BSc), 400 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCurriculum label in the document: CCMAS.\nCompulsory courses:\nCYB442 Steganography-Access Methods and Data Hiding (2 units)\nCYB444 Cloud Computing Security (2 units)\nCYB445 Ethical Hacking and Reverse Engineering (2 units)\nCYB446 Deep and Dark Web Security (2 units)\nCYB447 Project I (3 units)\nCYB448 Project II (3 units)\nCUST-CYB443 Data Privacy and Technology (2 units)\nElectives: 2 credit units required. Elective courses:\nCUST-CYB445 Malware Analysis (2 units)\nCUST-CYB449 Blockchain Technology and Application (2 units)\nTotal credit units as printed in the curriculum: 18.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Cyber Security Science 400 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-ift-100-first-text0",
+    "text": "Information Technology (BSc), 100 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC131 Introduction to Computing Sciences (3 units)\nCUST-CSC132 Introduction to Front-End Web Development (2 units)\nGST131 Communication in English (2 units)\nMTH131 Elementary Mathematics I (2 units)\nCUST-MTH132 Elementary Mathematics III (2 units)\nPHY131 General Physics I (2 units)\nPHY133 General Physics Practical I (1 units)\nSTA131 Descriptive Statistics (3 units)\nTotal credit units as printed in the curriculum: 17.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Information Technology 100 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-ift-100-second-text0",
+    "text": "Information Technology (BSc), 100 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC141 Problem Solving (3 units)\nGST141 Nigerian People and Culture (2 units)\nMTH141 Elementary Mathematics II (2 units)\nPHY141 General Physics II (2 units)\nPHY143 General Physics Practical II (1 units)\nCUST-CSC142 Fundamentals of Data Science (3 units)\nCUST-STA141 Probability I (2 units)\nCUST-SWE142 Introduction to Software Fundamentals (2 units)\nCUST-GST142 Leadership Skills (1 units)\nTotal credit units as printed in the curriculum: 18.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Information Technology 100 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-ift-200-first-text0",
+    "text": "Information Technology (BSc), 200 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC231 Computer Programming I (3 units)\nENT231 Entrepreneurship and Innovation (2 units)\nIFT231 Digital Logic Design (2 units)\nIFT232 Computer Architecture and Organization (2 units)\nIFT235 Introduction to Information Technology (2 units)\nIFT233 Introduction to Web Technologies (2 units)\nCUST-MTH231 Mathematical Methods I (2 units)\nCUST-CSC237 Computing Mini-Project (2 units)\nTotal credit units as printed in the curriculum: 17.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Information Technology 200 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-ift-200-second-text0",
+    "text": "Information Technology (BSc), 200 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC241 Computer Programming II (3 units)\nGST241 Philosophy, Logic and Human Existence (2 units)\nIFT241 Human-Computer Interface (2 units)\nCUST-CYB244 System Analysis and Design (3 units)\nCUST-IFT242 Introduction to Web Technologies II (2 units)\nCUST-IFT244 Information Security Fundamentals (3 units)\nCUST-CYB242 System and Network Administration (3 units)\nCUST-SWE241 Introduction to Generative AI (2 units)\nTotal credit units as printed in the curriculum: 20.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Information Technology 200 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-ift-300-first-text0",
+    "text": "Information Technology (BSc), 300 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC331 Data Structure (3 units)\nCSC332 Artificial Intelligence (2 units)\nIFT331 Mobile Application Development (2 units)\nIFT332 Web Application Development using Content Management Systems (2 units)\nCSC335 Data Communications Systems and Network (3 units)\nIFT334 IT Innovation and Entrepreneurship (2 units)\nSWS311 SIWES (12 Weeks) (3 units)\nTotal credit units as printed in the curriculum: 17.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Information Technology 300 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-ift-300-second-text0",
+    "text": "Information Technology (BSc), 300 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC341 Operating Systems (2 units)\nCSC343 Data Management I (3 units)\nSWE344 Software Testing and Quality Assurance (2 units)\nENT341 Venture Creation (2 units)\nGST341 Peace and Conflict Resolution (2 units)\nIFT341 Web Application Development (2 units)\nIFT342 Ethics and Legal Issues in IT (2 units)\nIFT343 Network Servers and Infrastructures (2 units)\nTotal credit units as printed in the curriculum: 17.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Information Technology 300 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-ift-400-first-text0",
+    "text": "Information Technology (BSc), 400 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCurriculum label in the document: CCMAS.\nCompulsory courses:\nCSC433 Research Methodology and Technical Report Writing (3 units)\nIFT431 Project Management (2 units)\nIFT432 Mobile and Pervasive Computing (2 units)\nCUS-IFT433 Network Security I (2 units)\nCUS-IFT434 Integrative Programming and Technology (3 units)\nCUS-IFT435 Enterprise Systems (2 units)\nSWS411 SIWES (12 Weeks) (3 units)\nElectives: 3 credit units required. Elective courses:\nCUS-CSC436 Data Management II (3 units)\nCUS-IFT439 Database Administration (3 units)\nTotal credit units as printed in the curriculum: 20.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Information Technology 400 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-ift-400-second-text0",
+    "text": "Information Technology (BSc), 400 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCurriculum label in the document: CCMAS.\nCompulsory courses:\nCUS-IFT441 Systems Administration and Management (3 units)\nIFT442 System integration and Architecture (2 units)\nIFT443 Wireless Communication and Networking (2 units)\nIFT447 Project I (3 units)\nIFT448 Project II (3 units)\nElectives: 3 credit units required. Elective courses:\nCUS-IFT445 Data and Application Security (3 units)\nCUS-IFT446 Network Security II (3 units)\nCUS-IFT448 Information Storage and Management (3 units)\nTotal credit units as printed in the curriculum: 16.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Information Technology 400 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-lis-100-first-text0",
+    "text": "Library and Information Science (BSc), 100 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC131 Introduction to Computing Sciences (3 units)\nLIS131 Introduction to Library and Information Science (3 units)\nLIS132 Basic Skills for Library and Information work (2 units)\nLIS133 Introduction to Digital Libraries (2 units)\nLIS134 Information User (2 units)\nGST131 Communication in English (2 units)\nMTH131 Elementary Mathematics I (2 units)\nSTA131 Descriptive Statistics (2 units)\nTotal credit units as printed in the curriculum: 18.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Library and Information Science 100 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-lis-100-second-text0",
+    "text": "Library and Information Science (BSc), 100 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC141 Introduction to Problem Solving (2 units)\nGST141 Nigerian People and Culture (2 units)\nCUS-CSC142 Fundamentals of Data Science (3 units)\nCUS-LIS141 Introduction to Library and Information Resources (2 units)\nCUS-LIS142 Information in Library and Society (3 units)\nLIS143 Introduction to Library Application Packages (2 units)\nCUS-STA141 Probability I (2 units)\nCUS-GST142 Leadership Skills (1 units)\nTotal credit units as printed in the curriculum: 17.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Library and Information Science 100 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-lis-200-first-text0",
+    "text": "Library and Information Science (BSc), 200 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nENT231 Entrepreneurship and Innovation (2 units)\nLIS233 Bibliography information Sources and services (2 units)\nLIS234 Management of Libraries and information Centers (2 units)\nLIS235 Library and Information Services for Children and Adolescents (2 units)\nLIS236 Serials Management (2 units)\nCUS-SWE235 Data Structure and Algorithm (3 units)\nCUS-IFT233 Introduction to Web Technology (2 units)\nCUS-IFT231 Digital Logic Design (2 units)\nTotal credit units as printed in the curriculum: 17.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Library and Information Science 200 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-lis-200-second-text0",
+    "text": "Library and Information Science (BSc), 200 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nGST241 Philosophy, Logic, Environment and Sustainable Development (2 units)\nLIS242 Organization of Knowledge I (2 units)\nLIS243 Library and Information Services to the Rural Community (2 units)\nLIS244 Introduction to ICT in LIS (2 units)\nLIS245 Philosophy of Library and Information Science (2 units)\nLIS246 Information Literacy (2 units)\nLIS247 Indigenous Knowledge System (2 units)\nCUS-SWE241 Introduction to Generative AI (2 units)\nTotal credit units as printed in the curriculum: 16.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Library and Information Science 200 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-lis-300-first-text0",
+    "text": "Library and Information Science (BSc), 300 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nLIS331 Organization of Knowledge II (3 units)\nLIS332 Reference and Information Services in LIS (2 units)\nLIS334 Knowledge Management (2 units)\nLIS335 Information Science (2 units)\nCUS-IFT334 Web Application Development using Content Management Systems (2 units)\nCUS-LIS346 Library and Information Resource Development (2 units)\nCUS-LIS347 Information Retrieval (Advanced Cataloguing) (2 units)\nSWS311 SIWES (12 Weeks) (3 units)\nCourses marked E (elective) in the curriculum:\nLIS333 Library Systems and Services (2 units)\nTotal credit units as printed in the curriculum: 20.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Library and Information Science 300 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-lis-300-second-text0",
+    "text": "Library and Information Science (BSc), 300 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC343 Data Management I (3 units)\nLIS341 Collection Management (2 units)\nLIS342 Hardware and Software Technologies (2 units)\nLIS343 Research and Statistical Methods in LIS (2 units)\nLIS344 Information Management and Marketing (2 units)\nGST341 Peace and Conflict Resolution (2 units)\nENT341 Venture Creation (2 units)\nCUS-LIS345 Disaster Planning for Libraries (2 units)\nTotal credit units as printed in the curriculum: 17.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Library and Information Science 300 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-lis-400-first-text0",
+    "text": "Library and Information Science (BSc), 400 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC433 Research Methodology and Technical Report Writing (3 units)\nLIS431 Indexing and Abstracting (2 units)\nLIS432 Publishing, Book Production and Book Trade (2 units)\nLIS433 Database Design and Management (2 units)\nLIS434 Infopreneurship (2 units)\nCUS-LIS435 Information Architecture (2 units)\nCUS-LIS436 Financial Management in Library and Information Centre (2 units)\nElectives: 2 credit units required. Elective courses:\nCUS-LIS437 Knowledge Management (2 units)\nCUS-LIS438 Information Ethics and Law (2 units)\nCUS-LIS439 Government Publications (2 units)\nCUS-LIS430 Resource Sharing and Networking (2 units)\nTotal credit units as printed in the curriculum: 17.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Library and Information Science 400 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-lis-400-second-text0",
+    "text": "Library and Information Science (BSc), 400 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nLIS441 Introduction to Archives and Records Management (2 units)\nLIS442 Preservation, Conservation and Security of Library and Information Resources (2 units)\nCUS-LIS443 Library Automation (2 units)\nCUS-LIS444 Personnel Management in Library and Information Centre (2 units)\nLIS447 Research Project I (3 units)\nLIS448 Research Project II (3 units)\nElectives: 2 credit units required. Elective courses:\nCUS-LIS445 Advocacy and Marketing of Library and Information Services (2 units)\nCUS-LIS446 Politics and Economies of Information (2 units)\nTotal credit units as printed in the curriculum: 16.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Library and Information Science 400 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-swe-100-first-text0",
+    "text": "Software Engineering (BSc), 100 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC131 Introduction to Computing Sciences (3 units)\nCUST-CSC132 Introduction Front-End to Web Development (2 units)\nGST131 Communication in English (2 units)\nMTH131 Elementary Mathematics I (2 units)\nCUST-MTH132 Elementary Mathematics III (2 units)\nPHY131 General Physics I (2 units)\nPHY133 General Physics Practical I (1 units)\nSTA131 Descriptive Statistics (3 units)\nTotal credit units as printed in the curriculum: 17.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Software Engineering 100 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-swe-100-second-text0",
+    "text": "Software Engineering (BSc), 100 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC141 Problem Solving (3 units)\nGST141 Nigerian People and Culture (2 units)\nMTH141 Elementary Mathematics II (2 units)\nPHY141 General Physics II (2 units)\nPHY143 General Physics Practical II (1 units)\nSTA141 Probability I (2 units)\nCUST-CSC142 Fundamentals of Data Science (3 units)\nCUST-SWE142 Introduction to Software Fundamentals (2 units)\nCUST-GST142 Leadership Skill (1 units)\nTotal credit units as printed in the curriculum: 18.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Software Engineering 100 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-swe-200-first-text0",
+    "text": "Software Engineering (BSc), 200 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC231 Computer Programming I (3 units)\nCSC235 Discrete Structure (2 units)\nENT231 Entrepreneurship and Innovation (2 units)\nIFT231 Digital Logic Design (2 units)\nIFT232 Computer Architecture and Organization (2 units)\nMTH231 Mathematical Methods I (2 units)\nSWE231 Introduction to Software Engineering (2 units)\nCUST-CSC237 Computing Mini Project (3 units)\nTotal credit units as printed in the curriculum: 18.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Software Engineering 200 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-swe-200-second-text0",
+    "text": "Software Engineering (BSc), 200 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC241 Computer Programming II (3 units)\nCYB244 System Analysis and Design (3 units)\nGST241 Philosophy, logic and Human Existence (3 units)\nIFT241 Human Computer Interface (2 units)\nMTH241 Mathematical Method II (Elementary Differential Equation I) (2 units)\nCUST-CYB242 System and Network Administration (3 units)\nCUST-SWE241 Introduction to Generative AI (2 units)\nTotal credit units as printed in the curriculum: 18.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Software Engineering 200 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-swe-300-first-text0",
+    "text": "Software Engineering (BSc), 300 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC331 Data Structures (3 units)\nCSC332 Artificial Intelligence (2 units)\nIFT332 Web Application Development Using Content Management System (2 units)\nSWE331 Object-oriented Analysis and Design (2 units)\nSWS311 SIWES (12 Weeks) (3 units)\nCUST-SWE332 Emerging Issues in Software Engineering (3 units)\nElectives: 2 credit units required. Elective courses:\nCUST-SWE333 Cloud Security (2 units)\nTotal credit units as printed in the curriculum: 17.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Software Engineering 300 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-swe-300-second-text0",
+    "text": "Software Engineering (BSc), 300 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCompulsory courses:\nCSC341 Operating Systems (3 units)\nENT341 Venture Creation (2 units)\nGST341 Peace and Conflict Resolution (2 units)\nSWE342 Software Engineering Innovation and New Technology (2 units)\nSWE344 Software Testing and Quality Assurance (2 units)\nSWE346 Software Construction (2 units)\nCUST-SWE343 Programming Language Concepts (3 units)\nCSC343 Data Management I (2 units)\nIFT341 Web Application Development (2 units)\nTotal credit units as printed in the curriculum: 20.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Software Engineering 300 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-swe-400-first-text0",
+    "text": "Software Engineering (BSc), 400 Level, First Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCurriculum label in the document: CCMAS.\nCompulsory courses:\nCSC433 Research Methodology and Technical Report Writing (3 units)\nSWE431 Software Configuration Management and Maintenance (2 units)\nIFT431 Project Management (2 units)\nSWS411 SIWES (12 Weeks) (3 units)\nCUST-SWE432 Software Modeling and Design Techniques (3 units)\nCUST-SWE433 Machine Learning (2 units)\nCUST-SWE436 Software Engineering Economics (2 units)\nElectives: 2 credit units required. Elective courses:\nCUST-CSC435 Advanced Python Programming (2 units)\nCUST-SWE434 Open-Source Software Development and Applications (2 units)\nTotal credit units as printed in the curriculum: 19.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Software Engineering 400 Level First Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
+    "chunk_id": "computing-curriculum-2025-2026-swe-400-second-text0",
+    "text": "Software Engineering (BSc), 400 Level, Second Semester, curriculum 2025-2026, Faculty of Computing and Informatics.\nCurriculum label in the document: CCMAS.\nCompulsory courses:\nSWE441 Software Architecture and Design (2 units)\nSWE447 Project I (3 units)\nSWE448 Project II (3 units)\nCUST-SWE442 Cloud Computing and DevOps (3 units)\nCUST-SWE443 Software Engineering Security (2 units)\nCUST-SWE444 Software System Performance Evaluation (3 units)\nElectives: 2 credit units required. Elective courses:\nCUST-SWE445 Data Analysis in Software Engineering (2 units)\nCUST-SWE446 Fault Tolerance Computing (2 units)\nCUST-IFT466 Network Security II (2 units)\nTotal credit units as printed in the curriculum: 18.",
+    "url": "computing-curriculum-2025-2026.pdf",
+    "title": "CUSTECH Computing Curriculum 2025-2026: Software Engineering 400 Level Second Semester",
+    "fetched_at": "2026-12-28T01:03:27.818730+00:00",
+    "status": "curriculum-2025-2026"
+  },
+  {
     "chunk_id": "custech-edu-ng-2026-2027-academic-calendar-text0",
     "text": "[ORIGINAL 2026/2027 academic calendar, approved by Senate on 2 September 2026. The resumption dates and registration deadlines in it were later changed by the adjusted calendar circular of 25 September 2026. If the two differ, the adjusted dates apply. The matriculation date given here may also have changed, because the university said a supplementary calendar would announce a new date.]\n\nCUSTECH Releases 2026/2027 Academic Calendar, Sets November 1st–10th for Late Registration\nThe Confluence University of Science and Technology (CUSTECH), Osara, Kogi State, has released its approved Academic Calendar for the 2026/2027 academic session, with late registration scheduled for Monday, November 1st to Tuesday, November 10th, 2026, at a penalty fee of ₦10,000.",
     "url": "https://custech.edu.ng/2026-2027-academic-calendar/",
@@ -2542,6 +2870,462 @@
     "title": "Confluence University of Science and Technology, Osara | Student Portal",
     "fetched_at": "2026-12-20T22:20:48.922039+00:00",
     "status": "current"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-00-text0",
+    "text": "The 2025/2026 fee schedule lists school fees for 56 programmes. For each programme the fee depends on the student's level (100 to 600 Level, where the programme has that level) and on whether the student is an Indigene or a Non-Indigene. To give a fee you need the programme, the level and the student's category. The schedule does not itemise what the fee covers. Fees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: how the fees are organised",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-01-text0",
+    "text": "School fees for Accounting in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦159,100; Non-Indigene ₦239,600\n200 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n300 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n400 Level: Indigene ₦121,600; Non-Indigene ₦182,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Accounting",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-02-text0",
+    "text": "School fees for Actuarial Science in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦159,100; Non-Indigene ₦239,600\n200 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n300 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n400 Level: Indigene ₦121,600; Non-Indigene ₦182,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Actuarial Science",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-03-text0",
+    "text": "School fees for Agricultural Engineering in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦162,100; Non-Indigene ₦222,100\n300 Level: Indigene ₦162,100; Non-Indigene ₦222,100\n400 Level: Indigene ₦162,100; Non-Indigene ₦222,100\n500 Level: Indigene ₦162,100; Non-Indigene ₦222,100\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Agricultural Engineering",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-04-text0",
+    "text": "School fees for Agriculture in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦162,100; Non-Indigene ₦268,650\n300 Level: Indigene ₦162,100; Non-Indigene ₦268,650\n400 Level: Indigene ₦162,100; Non-Indigene ₦268,650\n500 Level: Indigene ₦162,100; Non-Indigene ₦268,650\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Agriculture",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-05-text0",
+    "text": "School fees for Anatomy in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦348,600; Non-Indigene ₦469,000\n200 Level: Indigene ₦322,100; Non-Indigene ₦422,500\n300 Level: Indigene ₦322,100; Non-Indigene ₦422,500\n400 Level: Indigene ₦322,100; Non-Indigene ₦422,500\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Anatomy",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-06-text0",
+    "text": "School fees for Applied Geophysics in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦151,100; Non-Indigene ₦211,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Applied Geophysics",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-07-text0",
+    "text": "School fees for Architecture in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n500 Level: Indigene ₦151,100; Non-Indigene ₦211,100\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Architecture",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-08-text0",
+    "text": "School fees for Biochemistry in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦151,100; Non-Indigene ₦211,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Biochemistry",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-09-text0",
+    "text": "School fees for Biology in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦151,100; Non-Indigene ₦211,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Biology",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-10-text0",
+    "text": "School fees for Biology Education in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦108,600; Non-Indigene ₦169,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Biology Education",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-11-text0",
+    "text": "School fees for Building in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n500 Level: Indigene ₦151,100; Non-Indigene ₦211,100\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Building",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-12-text0",
+    "text": "School fees for Building Technology Education in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦108,600; Non-Indigene ₦169,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Building Technology Education",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-13-text0",
+    "text": "School fees for Business Administration in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦159,100; Non-Indigene ₦239,600\n200 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n300 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n400 Level: Indigene ₦121,600; Non-Indigene ₦182,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Business Administration",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-14-text0",
+    "text": "School fees for Chemical Engineering in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦108,600; Non-Indigene ₦169,100\n500 Level: Indigene ₦108,600; Non-Indigene ₦169,100\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Chemical Engineering",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-15-text0",
+    "text": "School fees for Chemistry in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦151,100; Non-Indigene ₦211,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Chemistry",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-16-text0",
+    "text": "School fees for Chemistry Education in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦108,600; Non-Indigene ₦169,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Chemistry Education",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-17-text0",
+    "text": "School fees for Civil Engineering in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦108,600; Non-Indigene ₦169,100\n500 Level: Indigene ₦108,600; Non-Indigene ₦169,100\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Civil Engineering",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-18-text0",
+    "text": "School fees for Computer Engineering in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦108,600; Non-Indigene ₦169,100\n500 Level: Indigene ₦108,600; Non-Indigene ₦169,100\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Computer Engineering",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-19-text0",
+    "text": "School fees for Computer Science in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦151,100; Non-Indigene ₦211,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Computer Science",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-20-text0",
+    "text": "School fees for Computer Science Education in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦108,600; Non-Indigene ₦169,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Computer Science Education",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-21-text0",
+    "text": "School fees for Cyber Security in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦151,100; Non-Indigene ₦211,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Cyber Security",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-22-text0",
+    "text": "School fees for Economics in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦159,100; Non-Indigene ₦239,600\n200 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n300 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n400 Level: Indigene ₦121,600; Non-Indigene ₦182,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Economics",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-23-text0",
+    "text": "School fees for Electrical and Electronics Engineering in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦108,600; Non-Indigene ₦169,100\n500 Level: Indigene ₦108,600; Non-Indigene ₦169,100\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Electrical and Electronics Engineering",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-24-text0",
+    "text": "School fees for Electrical and Electronics Technology Education in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦108,600; Non-Indigene ₦169,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Electrical and Electronics Technology Education",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-25-text0",
+    "text": "School fees for Geography in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦159,100; Non-Indigene ₦239,600\n200 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n300 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n400 Level: Indigene ₦121,600; Non-Indigene ₦182,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Geography",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-26-text0",
+    "text": "School fees for Geography Education in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦159,100; Non-Indigene ₦239,600\n200 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n300 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n400 Level: Indigene ₦108,600; Non-Indigene ₦169,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Geography Education",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-27-text0",
+    "text": "School fees for Geology in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦151,100; Non-Indigene ₦211,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Geology",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-28-text0",
+    "text": "School fees for Human Resource Management in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦159,100; Non-Indigene ₦239,600\n200 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n300 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n400 Level: Indigene ₦121,600; Non-Indigene ₦182,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Human Resource Management",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-29-text0",
+    "text": "School fees for Information Technology in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦151,100; Non-Indigene ₦211,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Information Technology",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-30-text0",
+    "text": "School fees for Law in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦238,600; Non-Indigene ₦376,600\n200 Level: Indigene ₦212,100; Non-Indigene ₦330,100\n300 Level: Indigene ₦212,100; Non-Indigene ₦330,100\n400 Level: Indigene ₦212,100; Non-Indigene ₦330,100\n500 Level: Indigene ₦212,100; Non-Indigene ₦330,100\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Law",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-31-text0",
+    "text": "School fees for Library and Information Science in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n500 Level: Indigene ₦151,100; Non-Indigene ₦211,100\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Library and Information Science",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-32-text0",
+    "text": "School fees for Marine Engineering in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦162,100; Non-Indigene ₦222,100\n300 Level: Indigene ₦162,100; Non-Indigene ₦222,100\n400 Level: Indigene ₦162,100; Non-Indigene ₦222,100\n500 Level: Indigene ₦162,100; Non-Indigene ₦222,100\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Marine Engineering",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-33-text0",
+    "text": "School fees for Materials and Metallurgical Engineering in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦162,100; Non-Indigene ₦222,100\n300 Level: Indigene ₦162,100; Non-Indigene ₦222,100\n400 Level: Indigene ₦162,100; Non-Indigene ₦222,100\n500 Level: Indigene ₦162,100; Non-Indigene ₦222,100\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Materials and Metallurgical Engineering",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-34-text0",
+    "text": "School fees for Mathematics in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦151,100; Non-Indigene ₦211,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Mathematics",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-35-text0",
+    "text": "School fees for Mathematics Education in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦108,600; Non-Indigene ₦169,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Mathematics Education",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-36-text0",
+    "text": "School fees for Mechanical (Automobile) Technology Education in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦108,600; Non-Indigene ₦169,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Mechanical (Automobile) Technology Education",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-37-text0",
+    "text": "School fees for Mechanical Engineering in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦108,600; Non-Indigene ₦169,100\n500 Level: Indigene ₦108,600; Non-Indigene ₦169,100\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Mechanical Engineering",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-38-text0",
+    "text": "School fees for Mechatronics Engineering in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦162,100; Non-Indigene ₦222,100\n300 Level: Indigene ₦162,100; Non-Indigene ₦222,100\n400 Level: Indigene ₦162,100; Non-Indigene ₦222,100\n500 Level: Indigene ₦162,100; Non-Indigene ₦222,100\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Mechatronics Engineering",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-39-text0",
+    "text": "School fees for Medical Laboratory Science in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦508,550; Non-Indigene ₦596,550\n200 Level: Indigene ₦482,050; Non-Indigene ₦550,050\n300 Level: Indigene ₦482,050; Non-Indigene ₦550,050\n400 Level: Indigene ₦482,050; Non-Indigene ₦550,050\n500 Level: Indigene ₦482,050; Non-Indigene ₦550,050\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Medical Laboratory Science",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-40-text0",
+    "text": "School fees for Medicine in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦568,550; Non-Indigene ₦656,550\n200 Level: Indigene ₦542,050; Non-Indigene ₦610,050\n300 Level: Indigene ₦542,050; Non-Indigene ₦610,050\n400 Level: Indigene ₦542,050; Non-Indigene ₦610,050\n500 Level: Indigene ₦542,050; Non-Indigene ₦610,050\n600 Level: Indigene ₦678,050; Non-Indigene ₦746,050\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Medicine",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-41-text0",
+    "text": "School fees for Metalworks Technology Education in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦108,600; Non-Indigene ₦169,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Metalworks Technology Education",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-42-text0",
+    "text": "School fees for Microbiology in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦151,100; Non-Indigene ₦211,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Microbiology",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-43-text0",
+    "text": "School fees for Mining Engineering in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦108,600; Non-Indigene ₦169,100\n500 Level: Indigene ₦108,600; Non-Indigene ₦169,100\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Mining Engineering",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-44-text0",
+    "text": "School fees for Nursing Science in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦538,550; Non-Indigene ₦626,550\n200 Level: Indigene ₦512,050; Non-Indigene ₦580,050\n300 Level: Indigene ₦512,050; Non-Indigene ₦580,050\n400 Level: Indigene ₦512,050; Non-Indigene ₦580,050\n500 Level: Indigene ₦512,050; Non-Indigene ₦580,050\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Nursing Science",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-45-text0",
+    "text": "School fees for Petroleum and Gas Engineering in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦162,100; Non-Indigene ₦222,100\n300 Level: Indigene ₦162,100; Non-Indigene ₦222,100\n400 Level: Indigene ₦162,100; Non-Indigene ₦222,100\n500 Level: Indigene ₦162,100; Non-Indigene ₦222,100\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Petroleum and Gas Engineering",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-46-text0",
+    "text": "School fees for Physics in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦151,100; Non-Indigene ₦211,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Physics",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-47-text0",
+    "text": "School fees for Physics Education in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦108,600; Non-Indigene ₦169,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Physics Education",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-48-text0",
+    "text": "School fees for Physiology in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦348,600; Non-Indigene ₦469,000\n200 Level: Indigene ₦322,100; Non-Indigene ₦422,500\n300 Level: Indigene ₦322,100; Non-Indigene ₦422,500\n400 Level: Indigene ₦322,100; Non-Indigene ₦422,500\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Physiology",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-49-text0",
+    "text": "School fees for Physiotherapy in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦348,600; Non-Indigene ₦469,000\n200 Level: Indigene ₦322,100; Non-Indigene ₦422,500\n300 Level: Indigene ₦322,100; Non-Indigene ₦422,500\n400 Level: Indigene ₦322,100; Non-Indigene ₦422,500\n500 Level: Indigene ₦322,100; Non-Indigene ₦422,500\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Physiotherapy",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-50-text0",
+    "text": "School fees for Radiography in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦508,550; Non-Indigene ₦596,550\n200 Level: Indigene ₦482,050; Non-Indigene ₦550,050\n300 Level: Indigene ₦482,050; Non-Indigene ₦550,050\n400 Level: Indigene ₦482,050; Non-Indigene ₦550,050\n500 Level: Indigene ₦482,050; Non-Indigene ₦550,050\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Radiography",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-51-text0",
+    "text": "School fees for Software Engineering in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦151,100; Non-Indigene ₦211,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Software Engineering",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-52-text0",
+    "text": "School fees for Statistics in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦151,100; Non-Indigene ₦211,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Statistics",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-53-text0",
+    "text": "School fees for Surveying and Geo-informatics in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦159,100; Non-Indigene ₦239,600\n200 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n300 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n400 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n500 Level: Indigene ₦121,600; Non-Indigene ₦182,100\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Surveying and Geo-informatics",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-54-text0",
+    "text": "School fees for Transport and Logistics Management in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦159,100; Non-Indigene ₦239,600\n200 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n300 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n400 Level: Indigene ₦121,600; Non-Indigene ₦182,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Transport and Logistics Management",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-55-text0",
+    "text": "School fees for Urban and Regional Planning in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦159,100; Non-Indigene ₦239,600\n200 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n300 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n400 Level: Indigene ₦121,600; Non-Indigene ₦182,100\n500 Level: Indigene ₦121,600; Non-Indigene ₦182,100\nThe schedule shows no fee (-) for: 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Urban and Regional Planning",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
+  },
+  {
+    "chunk_id": "fee-schedule-2025-2026-56-text0",
+    "text": "School fees for Woodworks Technology Education in the 2025/2026 session, from the official fee schedule.\n100 Level: Indigene ₦188,600; Non-Indigene ₦268,600\n200 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n300 Level: Indigene ₦151,100; Non-Indigene ₦211,100\n400 Level: Indigene ₦108,600; Non-Indigene ₦169,100\nThe schedule shows no fee (-) for: 500 Level, 600 Level.\nFees for the 2026/2027 session may be different: confirm the current amount with the Bursar's office before paying.",
+    "url": "fee-schedule-2025-2026.pdf",
+    "title": "CUSTECH Fee Schedule 2025/2026: Woodworks Technology Education",
+    "fetched_at": "2026-12-28T01:03:26.899729+00:00",
+    "status": "fees-2025-2026"
   },
   {
     "chunk_id": "student-handbook-2025-000-text0",

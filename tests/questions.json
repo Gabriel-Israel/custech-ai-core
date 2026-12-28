@@ -39,6 +39,17 @@
   {"id": "q34", "question": "How can I reach the Dean of Student Affairs by phone?", "contains": "08030896027"},
   {"id": "q35", "question": "How was the name CUSTECH coined?", "contains": "confluence of two major rivers"},
   {"id": "q36", "question": "What is the CUSTECH anthem?", "contains": "page viii"},
-  {"id": "q37", "question": "What is CUSTECH national anthem?", "contains": "National Anthem on page vii"}
+  {"id": "q37", "question": "What is CUSTECH national anthem?", "contains": "National Anthem on page vii"},
+  {"id": "q38", "question": "How much is the school fee for 100 level Computer Science for an indigene?", "contains": "School fees for Computer Science in the 2025/2026 session"},
+  {"id": "q39", "question": "What is the fee for Law students in 300 level who are non-indigene?", "contains": "School fees for Law in the 2025/2026 session"},
+  {"id": "q40", "question": "Which programme has a 600 level fee?", "contains": "600 Level: Indigene \u20a6678,050; Non-Indigene \u20a6746,050"},
+  {"id": "q41", "question": "How much does a Software Engineering student pay in 200 level?", "contains": "School fees for Software Engineering in the 2025/2026 session"},
+  {"id": "q42", "question": "What does the school fee cover?", "contains": "does not itemise what the fee covers"},
+  {"id": "q43", "question": "What courses does a 200 level Computer Science student take in the first semester?", "contains": "Computer Science (BSc), 200 Level, First Semester"},
+  {"id": "q44", "question": "In which semester is Artificial Intelligence taken in Software Engineering?", "contains": "Software Engineering (BSc), 300 Level, First Semester"},
+  {"id": "q45", "question": "What is the credit load for Cyber Security 300 level first semester?", "contains": "Cyber Security Science (BSc), 300 Level, First Semester"},
+  {"id": "q46", "question": "What is the course code for Machine Learning in Computer Science?", "contains": "CUS-SWE435 Machine Learning"},
+  {"id": "q47", "question": "How many credit units of electives must a Library and Information Science student take in 400 level first semester?", "contains": "Library and Information Science (BSc), 400 Level, First Semester"},
+  {"id": "q48", "question": "Which departments are in the Faculty of Computing and Informatics?", "contains": "It covers five departments"}  
 ]
 

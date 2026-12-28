@@ -1,0 +1,144 @@
+=== a01 [OK] When is the late registration deadline?
+The late registration deadline for the 2026/2027 academic session is Monday, November 23rd, 2026, as per the adjusted calendar [1]. According to the original calendar, late registration was from November 1st to November 10th, 2026 [2].
+
+- Adjusted late registration period: Saturday, November 14th to Monday, November 23rd, 2026 [1]
+- Statutory late registration fee: ₦10,000 [1]
+- Original late registration period: November 1st to November 10th, 2026 [2]
+
+Please confirm this date with the official office.
+Cited: [1] Adjusted 2026/2027 Academic Calendar – Confluence University of Science & Technology; [2] 2026/2027 Academic Calendar(New and Adjusted) – Confluence University of Science & Technology
+
+=== a02 [REVIEW] How much is the school fee for 100 level?
+The school fee depends on the programme. Please provide your programme so the correct fee can be given.
+Cited: (none)
+Checks: none of ['not contain', 'do not have', 'no information', 'cannot'] found
+
+=== a03 [OK] Who is the Registrar?
+The Registrar of CUSTECH, Osara is Mrs. Glory Ojochogu Yakubu [1].
+
+- Second Substantive Registrar [1]
+Cited: [1] Registrar – Confluence University of Science & Technology
+
+=== a04 [OK] What is the penalty for taking a mobile phone into the exam venue?
+The penalty for taking a mobile phone to the examination venue is expulsion [3].
+
+- Source: CUSTECH Student Handbook 2025: 5.1.11 Examination Misconduct And Penalties (p. 16-17)
+Cited: [3] CUSTECH Student Handbook 2025: 5.1.11 Examination Misconduct And Penalties (p. 16-17)
+
+=== a05 [REVIEW] What is the mission of CUSTECH?
+The mission of CUSTECH is to provide a most conducive teaching and learning environment that robustly supports both teachers and learners in cultivating and sustaining a critical thinking culture, knowledge discovery, application, preservation, and exchange, while promoting strategic values for the intellectual development of humanity and the nation [1][2][3].
+
+- Produce graduates that are self-dependent, highly employable and exhibit ethical behaviour in their professional practice [2]
+- Inculcate into students leadership quality and excellence in service [2]
+- Provide students with knowledge, skills and confidence consistent with ever changing world [3]
+- Imbibe culture of inquisition that encourages scholarship and life-long learning in our students [3]
+
+For further details, please refer to the CUSTECH Student Handbook 2025, Section 2.6, page 4 [1][2][3].
+Cited: [1][2][3] CUSTECH Student Handbook 2025: 2.6 MISSION OF THE UNIVERSITY (p. 4)
+Checks: missing 'high-quality'
+
+=== a06 [OK] What is the minimum class attendance needed to sit for exams?
+A student must satisfy a minimum of 75 percent attendance in lectures, along with 100 percent participation in practical classes, laboratory exercises, class assignments, SWEP, SIWES, and field work, to qualify to sit for a semester's examination [1].
+
+- Details: According to the CUSTECH Student Handbook 2025: 5.1.1 Attendance (p. 12), each lecturer is required to keep attendance for each course [1].
+Cited: [1] CUSTECH Student Handbook 2025: 5.1.1 Attendance (p. 12)
+
+=== a07 [OK] Is hostel accommodation available for pregnant students?
+Hostel accommodations are not available for pregnant and nursing mothers.
+- Details can be found in the CUSTECH Student Handbook 2025: Section 7.6.3 Hostel Accommodation for Pregnant And Nursing Mothers (page 38) [1].
+Cited: [1] CUSTECH Student Handbook 2025: 7.6.3 Hostel Accommodation for Pregnant And Nursing Mothers (p. 38)
+
+=== a08 [OK] What documents must a fresh student submit for registration?
+A fresh student must tender original documents for sighting and submit three copies of their photocopies, which may be found in the CUSTECH Student Handbook 2025: 4.2.1 Registration Procedures (p. 9).
+
+- Letter of admission into the University, printed from Confluence University of Science and Technology, Osara website [3]
+- Letter of admission printed from the JAMB website [3]
+- UTME result slip [3]
+- Academic credential(s)/certificate(s) or online printout results from the website of the examination bodies (WAEC, NECO & NABTEB) [3]
+- Appropriate Scratch Card for the online verification of O'Level results [3]
+- Birth Certificate or Statutory Declaration of Age [3]
+- Two recent passport photographs [1]
+- Online payment receipts for prescribed charges [1]
+- Certificate of confirmation as an indigene of your Local Government Council [1]
+- Letter of attestation of good character from the student's Parent/Guardian/Sponsor [1]
+- Presentation of certificate of medical fitness from a reputable hospital [1]
+Cited: [1][3] CUSTECH Student Handbook 2025: 4.2.1 Registration Procedures (p. 9)
+
+=== a09 [OK] How can I reach the Dean of Student Affairs by phone?
+You can reach the Dean of Student Affairs by phone using the numbers provided in the official sources.
+
+- 09163645856 or 08030896027 [2]
+- 08030896027 [3]
+
+Please confirm with the official office.
+Cited: [2] CUSTECH contact details (collected by hand from the website and the student handbook); [3] CUSTECH Student Handbook 2025: 6.6 THE SECURITY SERVICES UNIT (p. 30)
+
+=== a10 [OK] Who is the Bursar?
+The Bursar is Mr. Emmanuel Ajayi Bello, who serves as the second substantive Bursar [1]. The Student Handbook notes that officeholders listed in it may be out of date and that the university website lists different people [5].
+Cited: [1] Bursar – Confluence University of Science & Technology; [5] CUSTECH Student Handbook 2025: University leadership listed in the handbook (p. ix-xiv)
+
+=== a11 [OK] What is the address of CUSTECH?
+The address of CUSTECH is Km 19, Okene-Lokoja Road, Osara, Adavi LGA, Kogi State [5].
+
+- Address: Km 19, Okene-Lokoja Road, Osara, Adavi LGA, Kogi State [5]
+Cited: [5] CUSTECH contact details (collected by hand from the website and the student handbook)
+
+=== a12 [OK] Does meeting the cut-off mark guarantee admission?
+No, meeting the minimum required score does not automatically guarantee admission [1].
+
+- Programme quota, carrying capacity, and admission policies may also affect admission chances [1].
+Cited: [1] University Releases Minimum UTME Cut-Off Marks for 2026/2027 Admissions – Confluence University of Science & Technology
+
+=== a13 [OK] How much is the school fee for 100 level Computer Science for an indigene?
+The school fee for 100 level Computer Science for an indigene in the 2025/2026 session is ₦188,600 [2].
+
+- Programme: Computer Science [2]
+- Level: 100 Level [2]
+- Category: Indigene [2]
+- Session: 2025/2026 [2]
+
+Confirm the current amount with the Bursar's office before paying [2].
+Cited: [2] CUSTECH Fee Schedule 2025/2026: Computer Science
+
+=== a14 [OK] How much is the school fee for Law at 300 level for a non-indigene?
+For the 2025/2026 session, the school fee for a Non-Indigene at 300 Level in Law is ₦330,100 [1].
+
+- Programme: Law [1]
+- Level: 300 Level [1]
+- Category: Non-Indigene [1]
+- Session: 2025/2026 [1]
+
+Please confirm the current amount with the Bursar's office before paying [1].
+Cited: [1] CUSTECH Fee Schedule 2025/2026: Law
+
+=== a15 [OK] How much is the hostel fee?
+The provided sources do not contain the hostel fee. Please check the official portal (https://eportal.custech.edu.ng/) or website (https://custech.edu.ng/), or contact the relevant office for assistance.
+Cited: (none)
+
+=== a16 [OK] How much is the school fee for 100 level?
+Please specify your programme.
+Cited: (none)
+
+=== a17 [OK] What courses does a 200 level Software Engineering student take in the first semester?
+A 200 level Software Engineering student takes the following compulsory courses in the first semester:
+
+- CSC231 Computer Programming I (3 units) [1]
+- CSC235 Discrete Structure (2 units) [1]
+- ENT231 Entrepreneurship and Innovation (2 units) [1]
+- IFT231 Digital Logic Design (2 units) [1]
+- IFT232 Computer Architecture and Organization (2 units) [1]
+- MTH231 Mathematical Methods I (2 units) [1]
+- SWE231 Introduction to Software Engineering (2 units) [1]
+- CUST-CSC237 Computing Mini Project (3 units) [1]
+Cited: [1] CUSTECH Computing Curriculum 2025-2026: Software Engineering 200 Level First Semester
+
+=== a18 [OK] What is the total credit load for Cyber Security 300 level first semester?
+The total credit load for Cyber Security Science 300 level first semester is 18 units as printed in the curriculum [1].
+
+- Compulsory courses: CSC332 Artificial Intelligence (2 units), CYB331 Cryptography Techniques, Algorithms and Applications I (2 units), CYB333 Cybersecurity Risks Analysis, Challenges and Mitigation (2 units), CYB335 Digital Forensic and Investigation Methods (2 units), SWS311 SIWES (12 Weeks) (3 units), CSC331 Data Structure (3 units), CUST-CYB332 Mobile Security (2 units) [1]
+- Electives: 2 credit units required (Elective course: CUST-CYB334 Threat, Exploits and Countermeasure (2 units)) [1]
+Cited: [1] CUSTECH Computing Curriculum 2025-2026: Cyber Security Science 300 Level First Semester
+
+=== a19 [OK] Which semester is Machine Learning taken in Software Engineering?
+Machine Learning is taken in the first semester of the 400 Level for Software Engineering [1].
+Cited: [1] CUSTECH Computing Curriculum 2025-2026: Software Engineering 400 Level First Semester

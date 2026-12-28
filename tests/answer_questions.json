@@ -10,5 +10,12 @@
   {"id": "a09", "question": "How can I reach the Dean of Student Affairs by phone?", "all": ["09163645856", "08030896027"]},
   {"id": "a10", "question": "Who is the Bursar?", "all": ["Bello"]},
   {"id": "a11", "question": "What is the address of CUSTECH?", "all": ["Km 19"]},
-  {"id": "a12", "question": "Does meeting the cut-off mark guarantee admission?", "any": ["not automatically", "not guarantee"]}
+  {"id": "a12", "question": "Does meeting the cut-off mark guarantee admission?", "any": ["not automatically", "not guarantee"]},
+  {"id": "a13", "question": "How much is the school fee for 100 level Computer Science for an indigene?", "all": ["188,600"]},
+  {"id": "a14", "question": "How much is the school fee for Law at 300 level for a non-indigene?", "all": ["330,100"]},
+  {"id": "a15", "question": "How much is the hostel fee?", "any": ["not contain", "do not have", "no information", "cannot", "not available", "not list"], "none": ["188,600", "268,600"]},
+  {"id": "a16", "question": "How much is the school fee for 100 level?", "any": ["which programme", "what programme", "your programme", "the programme"], "none": ["\u20a6"]},
+  {"id": "a17", "question": "What courses does a 200 level Software Engineering student take in the first semester?", "all": ["SWE231", "CSC231", "IFT231", "MTH231"]},
+  {"id": "a18", "question": "What is the total credit load for Cyber Security 300 level first semester?", "all": ["18"]},
+  {"id": "a19", "question": "Which semester is Machine Learning taken in Software Engineering?", "all": ["400", "first"]}
 ]
