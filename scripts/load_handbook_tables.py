@@ -123,6 +123,15 @@ def main() -> None:
     entries.append(("matriculation", "4.3 Matriculation and the matriculation oath (p. 10)",
                     ["Matriculation and the full matriculation oath:"]
                     + [ln for ln in matric.splitlines() if ln]))
+    
+    # Anthems: one entry per page, keeping the line breaks
+    with pdfplumber.open(PDF_PATH) as pdf:
+        for key, page_no, name, label in [("anthem-national", 7, "National Anthem", "vii"),
+                                          ("anthem-custech", 8, "CUSTECH Anthem", "viii")]:
+            raw = pdf.pages[page_no - 1].extract_text(x_tolerance=1.5) or ""
+            body = [ln.strip() for ln in raw.splitlines()
+                    if ln.strip() and ln.strip() != HEADER and not FOOTER_RE.match(ln.strip())]
+            entries.append((key, f"{name}, full text (p. {label})", [f"{name}:"] + body))
 
     # Write the new entries, then remove the fragmented versions
     OUT_DIR.mkdir(parents=True, exist_ok=True)
