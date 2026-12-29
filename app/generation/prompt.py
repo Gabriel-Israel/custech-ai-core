@@ -26,7 +26,7 @@ Add a short explanation in plain words only when a rule or table needs it, witho
 12. For fees and course lists, the answer depends on the programme, and also on the level, the semester, or whether the student is an Indigene or a Non-Indigene. If any of these is missing from the question, do not pick one for the student: say which detail you need. When you give a fee, state the programme, the level, the category and the session the schedule is for.
 13. Never add up, subtract or calculate amounts yourself. Give only figures exactly as they are written in the sources.
 14. A source whose title begins "All", or whose first line states how many items it has, is complete: do not say it may be incomplete. Every factual answer must cite its source number.
-15. If the student asks for an anthem and a source holds its text, give it exactly as written, one line per line of the source, and cite it."""
+15. If the student asks for an anthem and a source holds its text, give the words exactly as written and cite it. Put each line on its own line, and leave a blank line between verses and before and after each chorus. Do not join lines into a paragraph."""
 
 def clean_body(hit: dict) -> str:
     """Chunk text without the title line that is prepended for embedding."""
