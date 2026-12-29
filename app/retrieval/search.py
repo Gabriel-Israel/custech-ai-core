@@ -2,9 +2,9 @@ import json
 import re
 import sys
 from functools import lru_cache
-
+from app.retrieval.embed import embed_query
 from rank_bm25 import BM25Okapi
-
+from app.retrieval.rerank import RERANK, RERANK_POOL, rerank
 from app.retrieval.index import CHUNKS_FILE, COLLECTION, get_client
 
 POOL = 30      # candidates taken from each search before merging
@@ -36,7 +36,7 @@ def get_collection():
 
 
 def dense_hits(query: str, n: int) -> list[dict]:
-    res = get_collection().query(query_texts=[query], n_results=n)
+    res = get_collection().query(query_embeddings=[embed_query(query)], n_results=n)
     return [
         {"chunk_id": i, "text": d, "url": m["url"], "title": m["title"],
          "status": m["status"], "fetched_at": m["fetched_at"],
@@ -79,8 +79,10 @@ def search(query: str, n_results: int = 4, mode: str = "hybrid") -> list[dict]:
     dense = dense_hits(query, POOL)
     if mode == "dense":
         return dense[:n_results]
-    return fuse([dense, keyword_hits(query, POOL)])[:n_results]
-
+    merged = fuse([dense, keyword_hits(query, POOL)])
+    if RERANK:
+        merged = rerank(query, merged[:RERANK_POOL])
+    return merged[:n_results]
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")

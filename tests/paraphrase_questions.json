@@ -1,0 +1,14 @@
+[
+  {"id": "p01", "question": "Where does the university's name come from?", "contains": "confluence of two major rivers"},
+  {"id": "p02", "question": "Can I bring my phone into the exam hall?", "contains": "takes a mobile phone to the examination venue"},
+  {"id": "p03", "question": "How often must I show up for lectures before I can write exams?", "contains": "75 percent attendance in lectures"},
+  {"id": "p04", "question": "Am I allowed to cook in my hostel room?", "contains": "Cooking inside rooms is strictly prohibited"},
+  {"id": "p05", "question": "What time must visitors leave the hostel?", "contains": "9am and 10pm"},
+  {"id": "p06", "question": "Can a guy keep his beard on campus?", "contains": "Beards must be well kept"},
+  {"id": "p07", "question": "What happens if I'm caught with a cheat note about the course?", "contains": "relevant to the examination/course"},
+  {"id": "p08", "question": "What do I pay as a law student from outside the state?", "contains": "School fees for Law in the 2025/2026 session"},
+  {"id": "p09", "question": "Who handles money matters in the university?", "contains": ["Emmanuel Ajayi Bello", "John Alaji"]},
+  {"id": "p10", "question": "What score do I need to get an A?", "contains": ["70-100 marks: grade A", "70-100; Grade: A"]},
+  {"id": "p11", "question": "What grade point average gives a first class?", "contains": ["Above: First Class", "CLASS OF DEGREE: First Class"]},
+  {"id": "p12", "question": "When do new students return to school?", "contains": "October 12th, 2026"}
+]

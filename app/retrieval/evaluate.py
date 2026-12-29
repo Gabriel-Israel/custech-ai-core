@@ -1,10 +1,11 @@
 import json
 import sys
+import os
 from pathlib import Path
 
 from app.retrieval.search import search
 
-QUESTIONS_FILE = Path("tests/questions.json")
+QUESTIONS_FILE = Path(os.getenv("QUESTIONS_FILE", "tests/questions.json"))
 TOP_K = 5
 
 

@@ -19,8 +19,8 @@ Rules:
 10. If the sources only tell the student where something can be found (a handbook page, a document or a web page), say exactly that and give the location.
 11. Never present a partial list as complete. If the student asks for a full list or table and the sources may show only part of it, say that the list may be incomplete and give the section and page where the full list is found. Never mix lists meant for different groups, such as male and female students.
 12. For fees and course lists, the answer depends on the programme, and also on the level, the semester, or whether the student is an Indigene or a Non-Indigene. If any of these is missing from the question, do not pick one for the student: say which detail you need. When you give a fee, state the programme, the level, the category and the session the schedule is for.
-13. Never add up, subtract or calculate amounts yourself. Give only figures exactly as they are written in the sources."""
-
+13. Never add up, subtract or calculate amounts yourself. Give only figures exactly as they are written in the sources.
+14. A source whose title begins "All", or whose first line states how many items it has, is complete: do not say it may be incomplete. Every factual answer must cite its source number."""
 def clean_body(hit: dict) -> str:
     """Chunk text without the title line that is prepended for embedding."""
     body = hit["text"]

@@ -1,0 +1,26 @@
+﻿Mode: hybrid
+
+rank 1     top1=0.655  p01  Where does the university's name come from?
+rank 3     top1=0.632  p02  Can I bring my phone into the exam hall?
+           top result was: student-handbook-2025-062-text1
+rank 2     top1=0.755  p03  How often must I show up for lectures before I can write exams?
+           top result was: student-handbook-2025-043-text0
+rank 1     top1=0.722  p04  Am I allowed to cook in my hostel room?
+rank 1     top1=0.666  p05  What time must visitors leave the hostel?
+rank 3     top1=0.622  p06  Can a guy keep his beard on campus?
+           top result was: student-handbook-2025-121-text0
+rank 1     top1=0.661  p07  What happens if I'm caught with a cheat note about the course?
+rank 1     top1=0.645  p08  What do I pay as a law student from outside the state?
+MISS       top1=0.704  p09  Who handles money matters in the university?
+           top result was: student-handbook-2025-027-text0
+MISS       top1=0.639  p10  What score do I need to get an A?
+           top result was: student-handbook-2025-073-text1
+MISS       top1=0.691  p11  What grade point average gives a first class?
+           top result was: student-handbook-2025-074-text3
+rank 2     top1=0.625  p12  When do new students return to school?
+           top result was: custech-edu-ng-adjusted-2026-2027-academic-calendar-text4
+
+Answerable questions: 12
+  hit@1: 5/12 = 42%
+  hit@3: 9/12 = 75%
+  hit@5: 9/12 = 75%
