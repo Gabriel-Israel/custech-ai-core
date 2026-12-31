@@ -17,6 +17,7 @@ from pydantic import BaseModel, Field
 
 from app.generation.answer import ask
 from app.generation.llm import llm_enabled
+from fastapi.staticfiles import StaticFiles
 
 load_dotenv()
 
@@ -48,7 +49,7 @@ app.add_middleware(
     allow_methods=["GET", "POST"],
     allow_headers=["Content-Type"],
 )
-
+app.mount("/assets", StaticFiles(directory=WEB_DIR / "assets"), name="assets")
 
 class AskRequest(BaseModel):
     question: str = Field(min_length=2, max_length=500)
