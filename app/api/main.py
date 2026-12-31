@@ -18,6 +18,7 @@ from pydantic import BaseModel, Field
 from app.generation.answer import ask
 from app.generation.llm import llm_enabled
 from fastapi.staticfiles import StaticFiles
+from app.generation.rewrite import standalone
 
 load_dotenv()
 
@@ -53,7 +54,7 @@ app.mount("/assets", StaticFiles(directory=WEB_DIR / "assets"), name="assets")
 
 class AskRequest(BaseModel):
     question: str = Field(min_length=2, max_length=500)
-
+    history: list[str] = Field(default_factory=list, max_length=3)
 
 class FeedbackRequest(BaseModel):
     id: str = Field(min_length=4, max_length=32)
@@ -140,6 +141,10 @@ def api_ask(body: AskRequest, request: Request) -> dict:
     check_rate(ip, _recent, PER_MINUTE)
 
     question = body.question.strip()
+    if body.history and llm_enabled() and llm_allowed():
+        _day["count"] += 1
+        asked, question = question, standalone(question, body.history)
+        log_event("rewrites.jsonl", {"asked": asked, "searched": question})
     key = " ".join(question.lower().split())
     qid = uuid.uuid4().hex[:12]
 

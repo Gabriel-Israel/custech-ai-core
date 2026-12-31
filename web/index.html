@@ -912,7 +912,7 @@
           const res = await fetch(API.ask, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ question: q }),
+            body: JSON.stringify({ question: q, history: chat.messages.filter(m => m.who === "user").map(m => m.text).slice(-4, -1) }),
           });
           if (!res.ok)
             throw new Error(
