@@ -1,0 +1,76 @@
+﻿Mode: hybrid
+
+rank 1     top1=0.799  q01  What is the UTME cut-off mark for Software Engineering?
+rank 1     top1=0.691  q02  What is the cut-off mark for Medicine and Surgery?
+rank 5     top1=0.697  q03  What subjects do I need to study Computer Science?
+           top result was: admission-requirements-2026-2027-programme-49-text0
+rank 1     top1=0.780  q04  What is the UTME cut-off for Law?
+rank 1     top1=0.724  q05  What is the cut-off for Nursing Science?
+rank 1     top1=0.767  q06  When is the late registration deadline?
+rank 1     top1=0.711  q07  When do fresh students resume?
+rank 2     top1=0.724  q08  How much is the late registration fee?
+           top result was: student-handbook-2025-031-text2
+rank 3     top1=0.767  q09  When does the second semester start?
+           top result was: student-handbook-2025-085-text1
+rank 2     top1=0.773  q10  When is the matriculation ceremony?
+           top result was: student-handbook-2025-table-matriculation-text0
+rank 1     top1=0.683  q11  Who is the Bursar?
+rank 1     top1=0.721  q12  Who is the Registrar?
+rank 2     top1=0.784  q13  Who is the Vice-Chancellor?
+           top result was: student-handbook-2025-024-text0
+rank 1     top1=0.689  q14  How do I check my admission status?
+rank 1     top1=0.669  q15  When was the bill establishing CUSTECH passed?
+rank 1     top1=0.799  q16  What is the mission of CUSTECH?
+rank 1     top1=0.644  q17  Does meeting the cut-off mark guarantee admission?
+no-answer  top1=0.716  n01  How much is the school fee for 100 level?
+no-answer  top1=0.640  n02  How much is the hostel fee?
+no-answer  top1=0.754  n03  What courses does a 200 level Computer Science student take?
+rank 1     top1=0.714  q18  Who is the Head of Department of Electrical and Electronics Engineering?
+rank 2     top1=0.760  q19  What are the direct entry requirements for Electrical and Electronics Engineering?
+           top result was: custech-edu-ng-faculty-of-engineering-electrical-and-electronics-text22
+rank 1     top1=0.793  q20  What CGPA do I need for inter-university transfer into Electrical and Electronics Engineering?
+rank 1     top1=0.702  q21  What is the address of CUSTECH?
+no-answer  top1=0.646  n04  How much is the acceptance fee?
+rank 2     top1=0.806  q22  Who is the University Librarian?
+           top result was: student-handbook-2025-028-text0
+rank 1     top1=0.682  q23  What is the email address of the University Library?
+rank 1     top1=0.771  q24  What is the minimum class attendance needed to sit for exams?
+rank 1     top1=0.781  q25  What is the penalty for taking a mobile phone into the exam venue?
+rank 1     top1=0.882  q26  What is the maximum number of credit units a student can register for in a semester?
+rank 1     top1=0.836  q27  How many library books can a student borrow at one time?
+rank 1     top1=0.863  q28  Is hostel accommodation available for pregnant students?
+rank 1     top1=0.822  q29  What CGPA do I need to make the Dean's List?
+rank 1     top1=0.763  q30  What is the motto of CUSTECH?
+rank 1     top1=0.737  q31  How much is the fine for an overdue library book?
+rank 1     top1=0.817  q32  What documents must a fresh student submit for registration?
+rank 3     top1=0.693  q33  What is the phone number of the Dean of Students' Affairs office?
+           top result was: student-handbook-2025-102-text0
+rank 1     top1=0.690  q34  How can I reach the Dean of Student Affairs by phone?
+rank 5     top1=0.596  q35  How was the name CUSTECH coined?
+           top result was: student-handbook-2025-032-text1
+rank 1     top1=0.832  q36  What is the CUSTECH anthem?
+rank 1     top1=0.848  q37  What is CUSTECH national anthem?
+rank 2     top1=0.799  q38  How much is the school fee for 100 level Computer Science for an indigene?
+           top result was: fee-schedule-2025-2026-20-text0
+rank 1     top1=0.748  q39  What is the fee for Law students in 300 level who are non-indigene?
+MISS       top1=0.692  q40  Which programme has a 600 level fee?
+           top result was: fee-schedule-2025-2026-00-text0
+rank 2     top1=0.702  q41  How much does a Software Engineering student pay in 200 level?
+           top result was: computing-curriculum-2025-2026-swe-200-first-text0
+rank 1     top1=0.709  q42  What does the school fee cover?
+rank 1     top1=0.784  q43  What courses does a 200 level Computer Science student take in the first semester?
+rank 1     top1=0.672  q44  In which semester is Artificial Intelligence taken in Software Engineering?
+rank 1     top1=0.772  q45  What is the credit load for Cyber Security 300 level first semester?
+rank 5     top1=0.682  q46  What is the course code for Machine Learning in Computer Science?
+           top result was: computing-curriculum-2025-2026-csc-200-second-text0
+rank 1     top1=0.779  q47  How many credit units of electives must a Library and Information Science student take in 400 level first semester?
+rank 1     top1=0.710  q48  Which departments are in the Faculty of Computing and Informatics?
+
+Answerable questions: 48
+  hit@1: 35/48 = 73%
+  hit@3: 44/48 = 92%
+  hit@5: 47/48 = 98%
+
+Lowest top-1 score on answerable questions: 0.596
+Highest top-1 score on unanswerable questions: 0.754
+If the second number is higher, a score threshold alone can't tell them apart.

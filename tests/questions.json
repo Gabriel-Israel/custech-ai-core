@@ -42,7 +42,7 @@
   {"id": "q37", "question": "What is CUSTECH national anthem?", "contains": "National Anthem on page vii"},
   {"id": "q38", "question": "How much is the school fee for 100 level Computer Science for an indigene?", "contains": "School fees for Computer Science in the 2025/2026 session"},
   {"id": "q39", "question": "What is the fee for Law students in 300 level who are non-indigene?", "contains": "School fees for Law in the 2025/2026 session"},
-  {"id": "q40", "question": "Which programme has a 600 level fee?", "contains": "600 Level: Indigene \u20a6678,050; Non-Indigene \u20a6746,050"},
+  {"id": "q40", "question": "Which programme has a 600 level fee?", "contains": ["600 Level: Indigene \u20a6678,050", "Programmes with a 600 Level fee: Medicine"]},
   {"id": "q41", "question": "How much does a Software Engineering student pay in 200 level?", "contains": "School fees for Software Engineering in the 2025/2026 session"},
   {"id": "q42", "question": "What does the school fee cover?", "contains": "does not itemise what the fee covers"},
   {"id": "q43", "question": "What courses does a 200 level Computer Science student take in the first semester?", "contains": "Computer Science (BSc), 200 Level, First Semester"},

@@ -70,3 +70,7 @@ check worded too narrowly; one was a real gap (website mission statement not ret
 - Added 2026/2027 admission requirements (56 courses, 9 faculties), replacing the website
   cut-off page. Retrieval: hit@1 34/48, hit@3 44/48, hit@5 47/48.
 - To confirm: Architecture cut-off (160 in the PDF, 180 on the website).
+
+- Added wording for grading and degree class, and a "money matters" note. Reworded set:
+  58 / 100 / 100 (was 42 / 75 / 75). These were targeted fixes for known misses, so this
+  is not independent evidence. Remaining miss: 600-level fee (comparison across entries).

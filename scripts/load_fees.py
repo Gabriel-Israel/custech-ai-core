@@ -51,6 +51,7 @@ def main() -> None:
 
     warnings: list[str] = []
     programmes: list[str] = []
+    six_hundred: list[str] = []
 
     for row in table[1:]:
         cells = [clean(c) for c in row]
@@ -86,6 +87,8 @@ def main() -> None:
         (OUT_DIR / f"{DOC_ID}-{n:02d}.json").write_text(
             json.dumps(record, ensure_ascii=False, indent=2), encoding="utf-8")
         programmes.append(name)
+        if any(levels.get("600", {}).values()):
+            six_hundred.append(name)
 
     guide = (
         f"The {SESSION} fee schedule lists school fees for {len(programmes)} programmes. "

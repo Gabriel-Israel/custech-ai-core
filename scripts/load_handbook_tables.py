@@ -114,9 +114,9 @@ def main() -> None:
 
     # Grading and degree classes
     entries.append(("grading", "5.2.7 Grading system (p. 22)",
-                    ["Grading system:"] + [f"{s} marks: grade {g}, grade point {pt}, {r}" for s, g, pt, r in grade_rows]))
+                    ["Grading system: the score or marks needed for each grade, such as an A:"] + [f"{s} marks: grade {g}, grade point {pt}, {r}" for s, g, pt, r in grade_rows]))
     entries.append(("degree-class", "5.2.9 Degree classification (p. 24)",
-                    ["Class of degree by CGPA:"] + [f"CGPA {c}: {d}" for c, d in class_rows]))
+                    ["Class of degree: the grade point average (CGPA) needed, such as for First Class:"] + [f"CGPA {c}: {d}" for c, d in class_rows]))
 
     # Matriculation, including the whole oath
     matric = between(text, "4.3 MATRICULATION", "4.3.1 Matriculation Numbers")
