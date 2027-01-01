@@ -1,20 +1,20 @@
 === a01 [OK] When is the late registration deadline?
-Late registration will run from Saturday, November 14th to Monday, November 23rd, 2026, according to the adjusted 2026/2027 academic calendar [1]. 
+The late registration for the 2026/2027 academic session will run from Saturday, November 14th to Monday, November 23rd, 2026, as provided in the adjusted calendar [1].
 
-Please confirm with the official office or check the portal (https://eportal.custech.edu.ng/) or website (https://custech.edu.ng/).
+Please confirm with the official office or check the official portal (https://eportal.custech.edu.ng/) or website (https://custech.edu.ng/).
 Cited: [1] Adjusted 2026/2027 Academic Calendar – Confluence University of Science & Technology
 
 === a02 [REVIEW] How much is the school fee for 100 level?
-Please provide your programme (such as Physics Education, Computer Science Education, Biochemistry, Biology, Statistics, or Information Technology) so that the exact school fee for 100 level can be given [1][2][3][4][5][6].
-Cited: [1] CUSTECH Fee Schedule 2025/2026: Physics Education; [2] CUSTECH Fee Schedule 2025/2026: Computer Science Education; [3] CUSTECH Fee Schedule 2025/2026: Biochemistry; [4] CUSTECH Fee Schedule 2025/2026: Biology; [5] CUSTECH Fee Schedule 2025/2026: Statistics; [6] CUSTECH Fee Schedule 2025/2026: Information Technology
+To provide the correct school fee for 100 level, please specify your programme and whether you are an Indigene or a Non-Indigene.
+Cited: (none)
 Checks: none of ['not contain', 'do not have', 'no information', 'cannot'] found
 
 === a03 [OK] Who is the Registrar?
-The Registrar of CUSTECH is Mrs. Glory Ojochogu Yakubu, who serves as the second substantive Registrar [1]. The Student Handbook lists MS. OLUFUNKE E. HUDSON as Registrar [6].
+The Registrar of CUSTECH is Mrs. Glory Ojochogu Yakubu [1]. The Student Handbook lists MS. OLUFUNKE E. HUDSON as the Registrar [6].
 Cited: [1] Registrar – Confluence University of Science & Technology; [6] CUSTECH Student Handbook 2025: University leadership listed in the handbook (p. ix-xiv)
 
 === a04 [OK] What is the penalty for taking a mobile phone into the exam venue?
-The penalty for taking a mobile phone into the examination venue is **Expulsion** [1][2].
+The penalty for taking a mobile phone into the examination venue is **Expulsion** [1][2]. 
 
 Please confirm with the official office.
 Cited: [1] CUSTECH Student Handbook 2025: 5.1.11 Examination offence during the examination no. 19 (p. 16-18); [2] CUSTECH Student Handbook 2025: 5.1.11 All examination offences during the examination (p. 16-18)
@@ -30,52 +30,56 @@ Cited: [1][2][4] CUSTECH Student Handbook 2025: 2.6 MISSION OF THE UNIVERSITY (p
 Checks: missing 'high-quality'
 
 === a06 [OK] What is the minimum class attendance needed to sit for exams?
-To sit for a semester's examination, a student must attain a minimum of **75 percent** class attendance in lectures [1][3].
+A student must have a minimum of **75 percent** attendance in lectures to qualify to sit for a semester's examination [1][3]. In addition, a student needs **100 percent** participation in practical classes, laboratory exercises, class assignments, SWEP, SIWES, and field work [1].
 
-- A student must also have **100 percent** participation in practical classes, laboratory exercises, class assignments, SWEP, SIWES, and field work [1].
-- In addition, a candidate must be duly registered for the course and the examination [2].
+- Attendance requirement in lectures: **75 percent** [1][3]
+- Participation requirement in practical classes, laboratory exercises, class assignments, SWEP, SIWES, and field work: **100 percent** [1]
 
-Please confirm with the official office or check the Student Handbook 2025 (Section 5.1.1, page 12 and Section 5.2.6, page 22) [1][3].
-Cited: [1] CUSTECH Student Handbook 2025: 5.1.1 Attendance (p. 12); [2] CUSTECH Student Handbook 2025: 5.1.10 Qualification For Examination (p. 16); [3] CUSTECH Student Handbook 2025: 5.2.6 Adding/Dropping Course(s) (p. 22)
+Please confirm with the official office or check the Student Handbook 2025 (Section 5.1.1 Attendance, page 12) for more details [1].
+Cited: [1] CUSTECH Student Handbook 2025: 5.1.1 Attendance (p. 12); [3] CUSTECH Student Handbook 2025: 5.2.6 Adding/Dropping Course(s) (p. 22)
 
 === a07 [OK] Is hostel accommodation available for pregnant students?
 Hostel accommodations are not available for pregnant and nursing mothers [1].
 
-- CUSTECH Student Handbook 2025: Section 7.6.3 Hostel Accommodation for Pregnant And Nursing Mothers, page 38 [1]
+- CUSTECH Student Handbook 2025: Section 7.6.3 Hostel Accommodation for Pregnant And Nursing Mothers (p. 38) [1]
 Cited: [1] CUSTECH Student Handbook 2025: 7.6.3 Hostel Accommodation for Pregnant And Nursing Mothers (p. 38)
 
 === a08 [OK] What documents must a fresh student submit for registration?
-Fresh students must tender their original documents for sighting and submit three copies of their photocopies [1][3]. The list below may be incomplete; see CUSTECH Student Handbook 2025, Section 4.2.1, page 9 for full details [1][3].
+For registration, a fresh student must tender original documents for sighting and submit three photocopies of each item [1][3]. 
 
-1. Letter of admission into the University, printed from Confluence University of Science and Technology, Osara website [3]
-2. Letter of admission printed from the JAMB website [3]
-3. UTME result slip [3]
-4. Academic credential(s)/certificate(s) or online printout results from the website of the examination bodies (WAEC, NECO & NABTEB) [3]
-5. Appropriate Scratch Card for the online verification of O'Level results [3]
-6. Birth Certificate or Statutory Declaration of Age [3]
-7. Two recent passport photographs [1]
-8. Online payment receipts for prescribed charges [1]
-9. Certificate of confirmation as an indigene of your Local Government Council [1]
-10. Letter of attestation of good character from the student's Parent/Guardian/Sponsor [1]
-11. Presentation of certificate of medical fitness from a reputable hospital [1]
+- Letter of admission into the University, printed from Confluence University of Science and Technology, Osara website [3]
+- Letter of admission printed from the JAMB website [3]
+- UTME result slip [3]
+- Academic credential(s)/certificate(s) or online printout results from the website of the examination bodies (WAEC, NECO & NABTEB) [3]
+- Appropriate Scratch Card for the online verification of O'Level results [3]
+- Birth Certificate or Statutory Declaration of Age [3]
+- Two recent passport photographs [1]
+- Online payment receipts for prescribed charges [1]
+- Certificate of confirmation as an indigene of your Local Government Council [1]
+- Letter of attestation of good character from the student's Parent/Guardian/Sponsor [1]
+- Presentation of certificate of medical fitness from a reputable hospital [1]
+
+Source: CUSTECH Student Handbook 2025: 4.2.1 Registration Procedures (p. 9) [1][3].
 Cited: [1][3] CUSTECH Student Handbook 2025: 4.2.1 Registration Procedures (p. 9)
 
 === a09 [OK] How can I reach the Dean of Student Affairs by phone?
-You can reach the Dean of Student Affairs by phone using the numbers **08030896027** or **09163645856** [1][2]. The student handbook (2025 edition, section 6.6, p. 30 and section 2.8, p. 5) lists the numbers as **08030896027** and **09163645856**, while the website contact details list **09163645856** or **08030896027** [1][2][4].
+You can reach the Dean of Student Affairs by phone using the numbers **09163645856** or **08030896027** [1][2][4].
 
 Please confirm with the official office.
 Cited: [1] CUSTECH Student Handbook 2025: 6.6 THE SECURITY SERVICES UNIT (p. 30); [2] CUSTECH contact details (collected by hand from the website and the student handbook); [4] CUSTECH Student Handbook 2025: 2.8 IMPORTANT CONTACTS (p. 5)
 
 === a10 [OK] Who is the Bursar?
-The Bursar is Mr. Emmanuel Ajayi Bello [2].
-Cited: [2] Bursar – Confluence University of Science & Technology
+The Bursar is Mr. Emmanuel Ajayi Bello [2]. 
+
+As noted in the 2025 Student Handbook, the officeholders listed in the handbook may be out of date, as the university website pages list different people [5].
+Cited: [2] Bursar – Confluence University of Science & Technology; [5] CUSTECH Student Handbook 2025: University leadership listed in the handbook (p. ix-xiv)
 
 === a11 [OK] What is the address of CUSTECH?
-The address of CUSTECH is Km 19, Okene-Lokoja Road, Osara, Adavi LGA, Kogi State [1][5].
+The address of Confluence University of Science and Technology (CUSTECH) is Km 19, Okene-Lokoja Road, Osara, Adavi LGA, Kogi State [1][5].
 Cited: [1] CUSTECH contact details (collected by hand from the website and the student handbook); [5] CUSTECH Student Handbook 2025: 2.8 IMPORTANT CONTACTS (p. 5)
 
 === a12 [OK] Does meeting the cut-off mark guarantee admission?
-Meeting the cut-off mark does not automatically guarantee admission, because programme quota, carrying capacity, and admission policies also apply [1][2][3][4][5][6].
+No, meeting the cut-off mark does not automatically guarantee admission because programme quota, carrying capacity, and admission policies also apply [1][2][3][4][5][6].
 Cited: [1] CUSTECH 2026/2027 UTME (JAMB) Admission Requirements: Economics; [2] CUSTECH 2026/2027 UTME (JAMB) Admission Requirements: General UTME (JAMB) and O'Level requirements; [3] CUSTECH 2026/2027 UTME (JAMB) Admission Requirements: Business Administration; [4] CUSTECH 2026/2027 UTME (JAMB) Admission Requirements: Biochemistry; [5] CUSTECH 2026/2027 UTME (JAMB) Admission Requirements: Physics; [6] CUSTECH 2026/2027 UTME (JAMB) Admission Requirements: Radiography
 
 === a13 [OK] How much is the school fee for 100 level Computer Science for an indigene?
@@ -85,23 +89,24 @@ Fees for the 2026/2027 session may be different: confirm the current amount with
 Cited: [2] CUSTECH Fee Schedule 2025/2026: Computer Science
 
 === a14 [OK] How much is the school fee for Law at 300 level for a non-indigene?
-For the 2025/2026 session, the school fee for a Non-Indigene in 300 Level Law is **₦330,100** [1]. 
+For Law at the 300 level, the school fee for a non-indigene is **₦330,100** for the 2025/2026 academic session [1].
 
-Please confirm this amount with the Bursar's office before paying [1].
+Please confirm the current amount with the Bursar's office before paying [1].
 Cited: [1] CUSTECH Fee Schedule 2025/2026: Law
 
 === a15 [OK] How much is the hostel fee?
-The provided sources do not contain the hostel fee. Please contact the relevant office or check the official portal (https://eportal.custech.edu.ng/) or website (https://custech.edu.ng/).
+The provided sources do not contain the amount for the hostel fee. 
+
+Please check the official portal (https://eportal.custech.edu.ng/) or website (https://custech.edu.ng/), or contact the relevant university office for this information.
 Cited: (none)
 
-=== a16 [OK] How much is the school fee for 100 level?
-To provide the correct school fee for 100 level, please specify your programme (such as Physics Education, Computer Science Education, Biochemistry, Biology, Statistics, or Information Technology) and whether you are an Indigene or Non-Indigene [1][2][3][4][5][6].
-
-Please confirm the current amount with the Bursar's office before paying [1][2][3][4][5][6].
+=== a16 [REVIEW] How much is the school fee for 100 level?
+To give you the correct school fee for 100 level, please provide your specific programme and whether you are an Indigene or a Non-Indigene [1][2][3][4][5][6].
 Cited: [1] CUSTECH Fee Schedule 2025/2026: Physics Education; [2] CUSTECH Fee Schedule 2025/2026: Computer Science Education; [3] CUSTECH Fee Schedule 2025/2026: Biochemistry; [4] CUSTECH Fee Schedule 2025/2026: Biology; [5] CUSTECH Fee Schedule 2025/2026: Statistics; [6] CUSTECH Fee Schedule 2025/2026: Information Technology
+Checks: none of ['which programme', 'what programme', 'your programme', 'the programme'] found
 
 === a17 [OK] What courses does a 200 level Software Engineering student take in the first semester?
-For the 2025/2026 session, a 200 level Software Engineering student takes the following compulsory courses in the first semester [1]:
+A 200 level Software Engineering student takes the following compulsory courses in the first semester for the 2025-2026 curriculum:
 
 | Course Code | Course Title | Units |
 |---|---|---|
@@ -114,7 +119,7 @@ For the 2025/2026 session, a 200 level Software Engineering student takes the fo
 | SWE231 | Introduction to Software Engineering | 2 |
 | CUST-CSC237 | Computing Mini Project | 3 |
 
-The total credit units for this semester are **18** [1].
+The total credit units for this semester is 18 [1].
 Cited: [1] CUSTECH Computing Curriculum 2025-2026: Software Engineering 200 Level First Semester
 
 === a18 [OK] What is the total credit load for Cyber Security 300 level first semester?
@@ -122,38 +127,38 @@ The total credit load for Cyber Security Science 300 level first semester is **1
 Cited: [1] CUSTECH Computing Curriculum 2025-2026: Cyber Security Science 300 Level First Semester
 
 === a19 [OK] Which semester is Machine Learning taken in Software Engineering?
-Machine Learning is taken in the first semester of the 400 level in Software Engineering [1].
+Machine Learning is taken in the first semester of the 400 Level for Software Engineering [1].
 Cited: [1] CUSTECH Computing Curriculum 2025-2026: Software Engineering 400 Level First Semester
 
 === a20 [OK] What are all the examination offences during the exam and their penalties?
-The examination offences committed during the examination and their penalties are listed as follows according to the CUSTECH Student Handbook 2025: 5.1.11 All examination offences during the examination (p. 16-18) [2]. Since this source states it contains 24 offences, the list is complete [2][14].
+The examination offences committed during the examination and their penalties are listed as follows according to the CUSTECH Student Handbook 2025 (Section 5.1.11, pages 16-18) [2]:
 
 | Offence | Penalty |
 |---|---|
-| 1. Writing beyond the official termination of the examination | Deduction of **5 marks** on the spot by the Chief Invigilator. This will be communicated to the Dean of the Faculty, the HOD, the Faculty Examination Officer, and the course examiner for compliance. [2] |
-| 2. Talking to another student during the examination. | Deduction of **5 marks** on the spot by the Chief Invigilator after a report from the invigilator following the procedure as outlined in no. (1) above. [2] |
-| 3. Writing on the question paper | Deduction of **5 marks** on the spot by the Chief Invigilator after a report from the invigilator, following the procedure as outlined in no. (1) above. [2] |
-| 4. Being caught with extraneous material not relevant to the examination/course | Suspension for a **semester**. [2] |
-| 5. Any candidate caught with extraneous material inside the examination venue that is relevant to the examination/course | Expulsion [2] |
-| 6. Any candidate who also brought extraneous material into the examination venue that is relevant to the exam/course but was not caught using it | Expulsion [2] |
-| 7. Violating the sitting arrangement of the examination e.g., changing position without permission, etc. | Cancellation of the **exam** [2] |
-| 8. Anyone who brought into the examination hall already written answer script or continuation sheet | Expulsion [2] |
-| 9. Aiding and abetting examination misconduct e.g., transfer of materials. Deliberate exposure of answer booklet for others to copy | Suspension for **two semesters** [2] |
-| 10. Giving false information during the investigation involving cases of examination misconduct | Suspension for **two semesters** [2] |
-| 11. Found guilty of examination misconduct for the 2nd time (after a previous conviction) | Expulsion [2] |
-| 12. Assaulting, fighting any officials of the University | Expulsion [2] |
-| 13. Impersonation (both the impersonator and the collaborator) | Expulsion [2] |
-| 14. Failure to submit answer scripts at the end of the examination | Suspension for **two semesters** and cancellation of the **paper** [2] |
-| 15. Failure to sign out on the Attendance Register at the end of the examination and yet signed the attendance register. | Cancellation of the **paper** [2] |
-| 16. Refusal to surrender incriminating evidence or chewing and destroying material evidence | Expulsion [2] |
-| 17. Refusal to write a statement in respect of alleged examination misconduct | Expulsion [2] |
-| 18. Any candidate caught transferring or receiving any relevant material to or from another candidate during the conduct of the examination without permission | Expulsion [2] |
-| 19. Any candidate who takes a mobile phone to the examination venue | Expulsion [2] |
-| 20. Candidate caught exchanging calculators in the examination venue without permission | Cancellation of the **paper**. [2] |
-| 21. Exchange of examination booklets in the examination venue | Expulsion [2] |
-| 22. Being in possession of dangerous weapons in and around the examination venue | Expulsion [2] |
-| 23. Writing on any part of the body or clothes whether relevant or not | Expulsion [2] |
-| 24. Being caught with relevant writing or material at the back of the calculator or placed inside the math sets | Expulsion [2] |
+1. Writing beyond the official termination of the examination | Deduction of **5 marks** on the spot by the Chief Invigilator. This will be communicated to the Dean of the Faculty, the HOD, the Faculty Examination Officer, and the course examiner for compliance. [2]
+2. Talking to another student during the examination. | Deduction of **5 marks** on the spot by the Chief Invigilator after a report from the invigilator following the procedure as outlined in no. (1) above. [2]
+3. Writing on the question paper | Deduction of **5 marks** on the spot by the Chief Invigilator after a report from the invigilator, following the procedure as outlined in no. (1) above. [2]
+4. Being caught with extraneous material not relevant to the examination/course | Suspension for a semester [2]
+5. Any candidate caught with extraneous material inside the examination venue that is relevant to the examination/course | Expulsion [2]
+6. Any candidate who also brought extraneous material into the examination venue that is relevant to the exam/course but was not caught using it | Expulsion [2]
+7. Violating the sitting arrangement of the examination e.g., changing position without permission, etc. | Cancellation of the exam [2]
+8. Anyone who brought into the examination hall already written answer script or continuation sheet | Expulsion [2]
+9. Aiding and abetting examination misconduct e.g., transfer of materials. Deliberate exposure of answer booklet for others to copy | Suspension for two semesters [2]
+10. Giving false information during the investigation involving cases of examination misconduct | Suspension for two semesters [2]
+11. Found guilty of examination misconduct for the 2nd time (after a previous conviction) | Expulsion [2]
+12. Assaulting, fighting any officials of the University | Expulsion [2]
+13. Impersonation (both the impersonator and the collaborator) | Expulsion [2]
+14. Failure to submit answer scripts at the end of the examination | Suspension for two semesters and cancellation of the paper [2]
+15. Failure to sign out on the Attendance Register at the end of the examination and yet signed the attendance register. | Cancellation of the paper [2]
+16. Refusal to surrender incriminating evidence or chewing and destroying material evidence | Expulsion [2]
+17. Refusal to write a statement in respect of alleged examination misconduct | Expulsion [2]
+18. Any candidate caught transferring or receiving any relevant material to or from another candidate during the conduct of the examination without permission | Expulsion [2]
+19. Any candidate who takes a mobile phone to the examination venue | Expulsion [2]
+20. Candidate caught exchanging calculators in the examination venue without permission | Cancellation of the paper. [2]
+21. Exchange of examination booklets in the examination venue | Expulsion [2]
+22. Being in possession of dangerous weapons in and around the examination venue | Expulsion [2]
+23. Writing on any part of the body or clothes whether relevant or not | Expulsion [2]
+24. Being caught with relevant writing or material at the back of the calculator or placed inside the math sets | Expulsion [2]
 Cited: [2] CUSTECH Student Handbook 2025: 5.1.11 All examination offences during the examination (p. 16-18)
 
 === a21 [OK] What is the penalty for talking to another student during an exam?
@@ -163,22 +168,21 @@ Please confirm with the official office.
 Cited: [1] CUSTECH Student Handbook 2025: 5.1.11 Examination offence during the examination no. 2 (p. 16-18); [2] CUSTECH Student Handbook 2025: 5.1.11 All examination offences during the examination (p. 16-18)
 
 === a22 [OK] What is the dress code for male students?
-The acceptable dress and hair code for male students requires neat, black or natural-coloured hair without inscriptions, artificial curls, dreadlocks, plaiting, weaving, or braiding, alongside well-kept beards [1]. Male students must also maintain modest and decent dressing that reflects high morality and avoids unacceptable appearances such as earrings, sagging trousers, and unkempt clothing [2][4].
+The dress and appearance code for male students requires neat, black or natural-colored hair without inscriptions, artificial curls, dreadlocks, plaiting, weaving, or braiding, along with well-kept beards [1]. Male students must also maintain modest and decent dressing, avoiding items like earrings, sagging trousers, and hair plaiting or weaving [2][4].
 
-### Male Hair Guidelines
-1. The hair should be neat and well brushed or combed at all times [1].
-2. The hair should not be any other colour different from black (except it is natural colour) [1].
-3. Artificially curled hair is not acceptable [1].
-4. The hair should be well kept and groomed always [1].
-5. The haircuts should not carry inscriptions [1].
-6. Artificial dreadlocks, plaiting, weaving or braiding of hair are not acceptable [1].
-7. Beards must be well kept [1].
+- 1. The hair should be neat and well brushed or combed at all times [1].
+- 2. The hair should not be any other colour different from black (except it is natural colour) [1].
+- 3. Artificially curled hair is not acceptable [1].
+- 4. The hair should be well kept and groomed always [1].
+- 5. The haircuts should not carry inscriptions [1].
+- 6. Artificial dreadlocks, plaiting, weaving or braiding of hair are not acceptable [1].
+- 7. Beards must be well kept [1].
 
-*(Source: CUSTECH Student Handbook 2025: 7.3.1 Acceptable dress code for male students, p. 34)*
+As detailed in CUSTECH Student Handbook 2025: 7.3.1 Acceptable dress code for male students (p. 34) [1].
 Cited: [1] CUSTECH Student Handbook 2025: 7.3.1 Acceptable dress code for male students (p. 34); [2] CUSTECH Student Handbook 2025: 7.3 DRESS AND APPEARANCE CODE (p. 33); [4] CUSTECH Student Handbook 2025: 7.3.2 Unacceptable wears for students (p. 34-35)
 
 === a23 [OK] List all the hostel rules and regulations
-Here are the hostel rules and regulations as stated in the CUSTECH Student Handbook 2025: Section 7.6.1.1, pages 36-37 [1]:
+Here are all the hostel rules and regulations as stated in the CUSTECH Student Handbook 2025 (Section 7.6.1.1, pages 36-37) [1]:
 
 1. All students officially allocated bed spaces in halls of residence are made to sign an undertaking to be of good behaviour and to abide by University Rules and Regulations as stated below [1].
 2. University authority is not under any obligation to provide all students with hostel accommodation. Allocation of bed space in halls of residence is therefore a privilege and not a right [1].
@@ -209,7 +213,7 @@ Here are the hostel rules and regulations as stated in the CUSTECH Student Handb
 Cited: [1] CUSTECH Student Handbook 2025: 7.6.1.1 All hostel rules and regulations (p. 36-37)
 
 === a24 [OK] Recite the matriculation oath
-Here is the full text of the matriculation oath as taken by fresh students [1]:
+Here is the matriculation oath that fresh students take during the matriculation ceremony [1]:
 
 "I ................................................................. solemnly swear and undertake to observe
 and respect the provision of the Confluence University of Science and Technology
@@ -219,7 +223,50 @@ and vouch that I shall refrain and abstain from forming, joining or being a memb
 encourage membership of any secret society within or outside the CUSTECH campus.
 I further pledge and declare that I will pursue my educational career honestly and
 devotedly. Moreover, I promise to uphold the highest standard of morality at all times,
-in order to promote the good name of CUSTECH. So help me God" [1].
+in order to promote the good name of CUSTECH. So help me God" [1]
 
-*(Source: CUSTECH Student Handbook 2025, Section 4.3 Matriculation and the matriculation oath, page 10)* [1]
+*(Source: CUSTECH Student Handbook 2025: Section 4.3 Matriculation and the matriculation oath, page 10)*
 Cited: [1] CUSTECH Student Handbook 2025: 4.3 Matriculation and the matriculation oath (p. 10)
+
+=== a25 [OK] How many faculties and courses does CUSTECH have?
+CUSTECH has 9 faculties and 56 courses [2]. 
+
+### Faculties and Course Counts
+- **Agriculture**: 1 course [2]
+- **Computing & Informatics**: 5 courses [2]
+- **Engineering**: 11 courses [2]
+- **Environmental Sciences**: 5 courses [2]
+- **Management & Social Science**: 6 courses [2]
+- **College of Medical Sciences**: 7 courses [2]
+- **Science**: 9 courses [2]
+- **Science & Technology Education**: 11 courses [2]
+- **Law**: 1 course [2]
+Cited: [2] CUSTECH 2026/2027 UTME (JAMB) Admission Requirements: All faculties, colleges and courses at CUSTECH
+
+=== a26 [OK] Is Pharmacy offered at CUSTECH?
+Pharmacy is not listed among the courses offered in the 2026/2027 admission lists for Agriculture, Law, Science, or the College of Medical Sciences [1][4][5][6].
+Cited: [1] CUSTECH 2026/2027 UTME (JAMB) Admission Requirements: All courses in Agriculture; [4] CUSTECH 2026/2027 UTME (JAMB) Admission Requirements: All courses in Law; [5] CUSTECH 2026/2027 UTME (JAMB) Admission Requirements: All courses in Science; [6] CUSTECH 2026/2027 UTME (JAMB) Admission Requirements: All courses in College of Medical Sciences
+
+=== a27 [OK] Do you have Cyber Security?
+Yes, Cyber Security Science is offered at CUSTECH under the Faculty of Computing and Informatics [1][6]. 
+
+Admission requirements for Cyber Security:
+- Faculty: Computing & Informatics [6]
+- Minimum UTME Cut-off Mark: **180** [6]
+- UTME Subjects: Use of English (compulsory), Mathematics, Physics, and one of Biology or Chemistry [6]
+- O'Level Requirement: At least 5 credits including English Language, Mathematics, Physics, Chemistry, and one other option such as Biology or Geography/Computer Studies [6]
+
+Please confirm with the official office or check the official portal (https://eportal.custech.edu.ng/) or website (https://custech.edu.ng/) [6].
+Cited: [1] CUSTECH Computing Curriculum 2025-2026: Cyber Security Science 200 Level Second Semester; [6] CUSTECH 2026/2027 UTME (JAMB) Admission Requirements: Cyber Security
+
+=== a28 [OK] What is the JAMB cut-off for Nursing?
+The JAMB cut-off mark for Nursing Science in the College of Medical Sciences is **240** [1][2]. 
+
+Please remember to confirm with the official office.
+Cited: [1] CUSTECH 2026/2027 UTME (JAMB) Admission Requirements: Nursing Science; [2] CUSTECH 2026/2027 UTME (JAMB) Admission Requirements: All courses in College of Medical Sciences
+
+=== a29 [OK] What subjects do I need for Architecture?
+For Architecture in the Faculty of Environmental Sciences, you need Use of English plus Physics, Mathematics, and one other subject chosen from Chemistry, Geography, Biology, or Fine Art [1]. For your O'Level requirements, you need at least 5 credits including English Language, Mathematics, Physics, and Mathematics, along with other options from Chemistry, Geography, Biology, or Fine Art [1]. 
+
+Note: the university website page lists the Architecture cut-off as 180, while this document lists 160 [1]. Confirm with the Admissions Office [1].
+Cited: [1] CUSTECH 2026/2027 UTME (JAMB) Admission Requirements: Architecture

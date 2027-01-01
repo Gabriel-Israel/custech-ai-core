@@ -61,3 +61,12 @@ check worded too narrowly; one was a real gap (website mission statement not ret
 - Seven course codes carry different credit units in different departments
 - Website and handbook differ on officeholders and mission; website footer address is wrong
 - Course lists cover the computing faculty only
+
+## 31 Dec 2026
+- New frontend (responsive, dark mode, chat history, feedback)
+- Follow-up questions: rewritten by the model using up to 3 earlier questions, with the
+  latest one setting the topic. Checked by hand only; costs one extra model call each.
+
+- Added 2026/2027 admission requirements (56 courses, 9 faculties), replacing the website
+  cut-off page. Retrieval: hit@1 34/48, hit@3 44/48, hit@5 47/48.
+- To confirm: Architecture cut-off (160 in the PDF, 180 on the website).

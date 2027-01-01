@@ -22,5 +22,10 @@
   {"id": "a21", "question": "What is the penalty for talking to another student during an exam?", "all": ["5 marks"]},
   {"id": "a22", "question": "What is the dress code for male students?", "all": ["beard", "haircut", "dreadlock"]},
   {"id": "a23", "question": "List all the hostel rules and regulations", "all": ["9am", "cooking", "weapon"]},
-  {"id": "a24", "question": "Recite the matriculation oath", "all": ["secret society", "So help me God"]}  
+  {"id": "a24", "question": "Recite the matriculation oath", "all": ["secret society", "So help me God"]},
+  {"id": "a25", "question": "How many faculties and courses does CUSTECH have?", "all": ["9", "56"]},
+  {"id": "a26", "question": "Is Pharmacy offered at CUSTECH?", "any": ["not in", "not listed", "not offered", "could not confirm", "couldn't confirm"]},
+  {"id": "a27", "question": "Do you have Cyber Security?", "all": ["Computing", "180"]},
+  {"id": "a28", "question": "What is the JAMB cut-off for Nursing?", "all": ["240"]},
+  {"id": "a29", "question": "What subjects do I need for Architecture?", "all": ["English", "Mathematics", "160", "180"]}
 ]
