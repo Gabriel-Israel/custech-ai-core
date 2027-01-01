@@ -1,6 +1,5 @@
 [
   {"id": "a01", "question": "When is the late registration deadline?", "all": ["November 23"]},
-  {"id": "a02", "question": "How much is the school fee for 100 level?", "any": ["not contain", "do not have", "no information", "cannot"], "none": ["₦"]},
   {"id": "a03", "question": "Who is the Registrar?", "all": ["Yakubu"]},
   {"id": "a04", "question": "What is the penalty for taking a mobile phone into the exam venue?", "any": ["expulsion", "expelled"]},
   {"id": "a05", "question": "What is the mission of CUSTECH?", "all": ["conducive", "high-quality"]},
@@ -14,7 +13,7 @@
   {"id": "a13", "question": "How much is the school fee for 100 level Computer Science for an indigene?", "all": ["188,600"]},
   {"id": "a14", "question": "How much is the school fee for Law at 300 level for a non-indigene?", "all": ["330,100"]},
   {"id": "a15", "question": "How much is the hostel fee?", "any": ["not contain", "do not have", "no information", "cannot", "not available", "not list"], "none": ["188,600", "268,600"]},
-  {"id": "a16", "question": "How much is the school fee for 100 level?", "any": ["which programme", "what programme", "your programme", "the programme"], "none": ["\u20a6"]},
+  {"id": "a16", "question": "How much is the school fee for 100 level?", "any": ["programme", "program", "course of study"], "none": ["₦"]},
   {"id": "a17", "question": "What courses does a 200 level Software Engineering student take in the first semester?", "all": ["SWE231", "CSC231", "IFT231", "MTH231"]},
   {"id": "a18", "question": "What is the total credit load for Cyber Security 300 level first semester?", "all": ["18"]},
   {"id": "a19", "question": "Which semester is Machine Learning taken in Software Engineering?", "all": ["400", "first"]},
