@@ -142,7 +142,7 @@ def api_ask(body: AskRequest, request: Request) -> dict:
     ip = request.client.host if request.client else "unknown"
     check_rate(ip, _recent, PER_MINUTE)
     app_config = get_app(body.app)
-    if not app_config:
+    if not app_config or app_config.get("type") == "triage":
         raise HTTPException(status_code=404, detail="Unknown application.")
 
     question = body.question.strip()

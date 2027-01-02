@@ -1,0 +1,6 @@
+{
+  "url": "campusguidian-help",
+  "title": "CampusGuidian AI help",
+  "fetched_at": "2027-01-02T00:00:00+00:00",
+  "text": "Reporting a fault: log in, open \"Report a fault\", add a title, category, place on campus, exact spot and description. A photo is optional (JPEG, PNG or WebP, up to 10 MB).\nCategories: Plumbing, Electrical, Furniture, Building / Structure, Other.\nUrgent: tick it only for danger to people or property, such as exposed wires, flooding, a gas smell or structural damage. On-duty staff are alerted immediately.\nSuggest button: proposes a title, category and urgency from your description. Check them before submitting.\nFollowing a report: open your reports to see its status: Received, Assigned, In Progress, Resolved or Reopened.\nAfter a fix: you can confirm it, or reopen it within 14 days of it being resolved if you have not already confirmed it.\nForgot password: use the password reset link on the login page."
+}

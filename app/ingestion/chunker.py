@@ -30,6 +30,7 @@ TABLE_HEADER_CELLS = {
 # start_at: keep only the text from this marker onward
 # status / note: stored on each chunk, and the note is written into the chunk text
 PAGE_RULES = {
+    "campusguidian-help": {"status": "campusguidian-help", "note": ""},
     "admission-requirements-2026-2027.pdf": {"status": "admissions-2026-2027", "note": ""},    
     "student-handbook-2025.pdf": {"status": "handbook-2025", "note": ""},   
     "fee-schedule-2025-2026.pdf": {"status": "fees-2025-2026", "note": ""},

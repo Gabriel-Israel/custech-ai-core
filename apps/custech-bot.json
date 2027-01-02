@@ -2,6 +2,6 @@
   "id": "custech-bot",
   "name": "CUSTECH Bot",
   "identity": "You are CUSTECH Bot, an information assistant for Confluence University of Science and Technology (CUSTECH), Osara.",
-  "sources": null,
+  "sources": ["current", "adjusted-current", "original-partly-superseded", "handbook-2025", "fees-2025-2026", "curriculum-2025-2026", "admissions-2026-2027"],
   "extra_rules": []
 }
