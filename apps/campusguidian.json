@@ -1,0 +1,6 @@
+{
+  "id": "campusguidian",
+  "type": "triage",
+  "name": "CampusGuidian AI",
+  "categories": ["plumbing", "electrical", "furniture", "building", "other"]
+}

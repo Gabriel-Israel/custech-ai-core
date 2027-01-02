@@ -3,12 +3,13 @@ import os
 import threading
 import time
 import uuid
+import hmac
 from collections import OrderedDict, defaultdict, deque
 from contextlib import asynccontextmanager
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Literal
-
+from app.assist.triage import triage
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
@@ -182,6 +183,21 @@ def api_feedback(body: FeedbackRequest, request: Request) -> dict:
     log_event("feedback.jsonl", {"id": body.id, "rating": body.rating, "comment": body.comment.strip()})
     return {"status": "ok"}
 
+class TriageRequest(BaseModel):
+    description: str = Field(min_length=5, max_length=1000)
+
+
+@app.post("/api/v1/triage")
+def api_triage(body: TriageRequest, request: Request) -> dict:
+    expected = os.getenv("SERVICE_KEY", "")
+    given = request.headers.get("x-service-key", "")
+    if not expected or not hmac.compare_digest(given.encode(), expected.encode()):
+        raise HTTPException(status_code=401, detail="Not allowed.")
+    check_rate(client_ip(request) if "client_ip" in globals() else request.client.host, _recent, 30)
+    use_llm = llm_enabled() and llm_allowed()
+    if use_llm:
+        _day["count"] += 1
+    return triage(body.description, use_llm)
 
 @app.get("/")
 def home() -> FileResponse:
