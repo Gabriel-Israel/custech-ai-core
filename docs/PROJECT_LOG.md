@@ -74,3 +74,7 @@ check worded too narrowly; one was a real gap (website mission statement not ret
 - Added wording for grading and degree class, and a "money matters" note. Reworded set:
   58 / 100 / 100 (was 42 / 75 / 75). These were targeted fixes for known misses, so this
   is not independent evidence. Remaining miss: 600-level fee (comparison across entries).
+
+- CampusGuidian connected to the AI Core: report suggestions (title, category, urgency)
+  and a help chat that searches only its own help text. First triage test on 14 made-up
+  reports: 12/14 category, 13/14 priority, no urgent report missed.
