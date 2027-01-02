@@ -16,6 +16,14 @@
     "status": "current"
   },
   {
+    "chunk_id": "campusguidian-help-text0",
+    "text": "Reporting a fault: log in, open \"Report a fault\", add a title, category, place on campus, exact spot and description. A photo is optional (JPEG, PNG or WebP, up to 10 MB).\nCategories: Plumbing, Electrical, Furniture, Building / Structure, Other.\nUrgent: tick it only for danger to people or property, such as exposed wires, flooding, a gas smell or structural damage. On-duty staff are alerted immediately.\nSuggest button: proposes a title, category and urgency from your description. Check them before submitting.\nFollowing a report: open your reports to see its status: Received, Assigned, In Progress, Resolved or Reopened.\nAfter a fix: you can confirm it, or reopen it within 14 days of it being resolved if you have not already confirmed it.\nForgot password: use the password reset link on the login page.",
+    "url": "campusguidian-help",
+    "title": "CampusGuidian AI help",
+    "fetched_at": "2027-01-02T00:00:00+00:00",
+    "status": "campusguidian-help"
+  },
+  {
     "chunk_id": "contact-text0",
     "text": "Confluence University of Science and Technology (CUSTECH), Osara. Address: Km 19, Okene-Lokoja Road, Osara, Adavi LGA, Kogi State.\n\nGeneral enquiries email: info@custech.edu.ng.\n\nBursar's office email: bursar@custech.edu.ng.\n\nUniversity Library email: library@custech.edu.ng.\n\nDean of Student Affairs office: email studentaffairs@custech.edu.ng. Phone: 09163645856 or 08030896027. The student handbook gives both numbers for this office, so a student can try either one.",
     "url": "https://custech.edu.ng/",
