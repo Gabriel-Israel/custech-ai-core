@@ -8,3 +8,5 @@ data/raw/
 .DS_Storedata/pdfs/
 data/pdfs/
 logs/
+
+*.pdf
