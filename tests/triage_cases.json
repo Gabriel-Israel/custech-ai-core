@@ -1,0 +1,16 @@
+[
+  {"text": "Water is pouring from a burst pipe and flooding the corridor", "category": "plumbing", "priority": "urgent"},
+  {"text": "The tap in the male hostel toilet keeps dripping", "category": "plumbing", "priority": "normal"},
+  {"text": "Toilet no dey flush since yesterday", "category": "plumbing", "priority": "normal"},
+  {"text": "There is a bare wire hanging near the lecture room door", "category": "electrical", "priority": "urgent"},
+  {"text": "Two bulbs in LR5 are not working", "category": "electrical", "priority": "normal"},
+  {"text": "The ceiling fan is shaking badly and looks like it will fall on students", "category": "electrical", "priority": "urgent"},
+  {"text": "Three chairs in the library have broken legs", "category": "furniture", "priority": "normal"},
+  {"text": "My wardrobe door in the hostel has come off", "category": "furniture", "priority": "normal"},
+  {"text": "A large crack on the wall is getting wider and blocks are dropping", "category": "building", "priority": "urgent"},
+  {"text": "The window glass in the office is cracked", "category": "building", "priority": "normal"},
+  {"text": "The door lock of the lab is spoilt", "category": "building", "priority": "normal"},
+  {"text": "Grass around the hostel is overgrown", "category": "other", "priority": "normal"},
+  {"text": "The fire extinguisher bracket is loose", "category": "other", "priority": "normal"},
+  {"text": "I smell gas in the chemistry laboratory", "category": "other", "priority": "urgent"}
+]
