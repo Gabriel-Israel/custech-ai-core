@@ -19,7 +19,7 @@ from app.generation.answer import ask
 from app.generation.llm import llm_enabled
 from fastapi.staticfiles import StaticFiles
 from app.generation.rewrite import standalone
-
+from app.registry import get_app
 load_dotenv()
 
 ALLOWED_ORIGINS = [
@@ -55,6 +55,7 @@ app.mount("/assets", StaticFiles(directory=WEB_DIR / "assets"), name="assets")
 class AskRequest(BaseModel):
     question: str = Field(min_length=2, max_length=500)
     history: list[str] = Field(default_factory=list, max_length=3)
+    app: str = "custech-bot"
 
 class FeedbackRequest(BaseModel):
     id: str = Field(min_length=4, max_length=32)
@@ -139,18 +140,21 @@ def health() -> dict:
 def api_ask(body: AskRequest, request: Request) -> dict:
     ip = request.client.host if request.client else "unknown"
     check_rate(ip, _recent, PER_MINUTE)
+    app_config = get_app(body.app)
+    if not app_config:
+        raise HTTPException(status_code=404, detail="Unknown application.")
 
     question = body.question.strip()
     if body.history and llm_enabled() and llm_allowed():
         _day["count"] += 1
         asked, question = question, standalone(question, body.history)
         log_event("rewrites.jsonl", {"asked": asked, "searched": question})
-    key = " ".join(question.lower().split())
+    key = body.app + "|" + " ".join(question.lower().split())
     qid = uuid.uuid4().hex[:12]
 
     cached = cache_get(key)
     if cached:
-        log_event("questions.jsonl", {"id": qid, "question": question,
+        log_event("questions.jsonl", {"id": qid, "app": body.app, "question": question,
                                        "outcome": outcome_of(cached), "cached": True})
         return {**cached, "cached": True, "id": qid}
 
@@ -159,18 +163,17 @@ def api_ask(body: AskRequest, request: Request) -> dict:
     if use_llm:
         _day["count"] += 1
 
-    result = ask(question, use_llm=use_llm)
+    result = ask(question, use_llm=use_llm, app=app_config)
     if ai_on and not use_llm:
         result["notice"] = ("The daily limit for AI-written answers has been reached. "
                             "Showing the most relevant passages instead.")
     if result["mode"] == "answer":
         cache_put(key, result)
 
-    log_event("questions.jsonl", {"id": qid, "question": question,
+    log_event("questions.jsonl", {"id": qid, "app": body.app, "question": question,
                                    "outcome": outcome_of(result), "cached": False,
                                    "cited": [g["title"] for g in result["sources"]]})
     return {**result, "cached": False, "id": qid}
-
 
 @app.post("/api/feedback")
 def api_feedback(body: FeedbackRequest, request: Request) -> dict:

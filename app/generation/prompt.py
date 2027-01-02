@@ -1,6 +1,7 @@
 import sys
 
 from app.retrieval.search import search
+from app.registry import system_prompt
 
 TOP_K = 5
 
@@ -39,7 +40,7 @@ def clean_body(hit: dict) -> str:
     return body
 
 
-def build_messages(question: str, hits: list[dict]) -> list[dict]:
+def build_messages(question: str, hits: list[dict], app: dict | None = None) -> list[dict]:
     blocks = []
     for n, h in enumerate(hits, start=1):
         meta = [f"title: {h.get('title') or h['url']}", f"status: {h['status']}"]
@@ -50,7 +51,7 @@ def build_messages(question: str, hits: list[dict]) -> list[dict]:
         blocks.append(f"[{n}] ({'; '.join(meta)})\n{clean_body(h)}")
     user = f"QUESTION: {question}\n\nSOURCES:\n\n" + "\n\n".join(blocks)
     return [
-        {"role": "system", "content": SYSTEM_PROMPT},
+        {"role": "system", "content": system_prompt(SYSTEM_PROMPT, app)},
         {"role": "user", "content": user},
     ]
 

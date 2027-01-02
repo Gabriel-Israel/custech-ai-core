@@ -35,29 +35,27 @@ def get_collection():
     return get_client().get_collection(COLLECTION)
 
 
-def dense_hits(query: str, n: int) -> list[dict]:
-    res = get_collection().query(query_embeddings=[embed_query(query)], n_results=n)
+def dense_hits(query: str, n: int, statuses: list[str] | None = None) -> list[dict]:
+    res = get_collection().query(
+        query_embeddings=[embed_query(query)], n_results=n,
+        where={"status": {"$in": statuses}} if statuses else None,
+    )
     return [
         {"chunk_id": i, "text": d, "url": m["url"], "title": m["title"],
-         "status": m["status"], "fetched_at": m["fetched_at"],
-         "score": round(1 - dist, 3)}
+         "status": m["status"], "fetched_at": m["fetched_at"], "score": round(1 - dist, 3)}
         for i, d, m, dist in zip(
-            res["ids"][0], res["documents"][0], res["metadatas"][0], res["distances"][0]
-        )
+            res["ids"][0], res["documents"][0], res["metadatas"][0], res["distances"][0])
     ]
 
-
-def keyword_hits(query: str, n: int) -> list[dict]:
+def keyword_hits(query: str, n: int, statuses: list[str] | None = None) -> list[dict]:
     bm25, chunks = load_bm25()
     scores = bm25.get_scores(tokenize(query))
-    order = sorted(range(len(chunks)), key=lambda i: scores[i], reverse=True)[:n]
-    return [
-        {"chunk_id": chunks[i]["chunk_id"], "text": chunks[i]["text"],
-         "url": chunks[i]["url"], "title": chunks[i]["title"],
-         "status": chunks[i]["status"], "fetched_at": chunks[i]["fetched_at"],
-         "score": 0.0}
-        for i in order if scores[i] > 0
-    ]
+    allowed = [i for i, c in enumerate(chunks)
+               if scores[i] > 0 and (not statuses or c["status"] in statuses)]
+    order = sorted(allowed, key=lambda i: scores[i], reverse=True)[:n]
+    keys = ("chunk_id", "text", "url", "title", "status", "fetched_at")
+    return [{**{k: chunks[i][k] for k in keys}, "score": 0.0} for i in order]
+
 
 
 def fuse(result_lists: list[list[dict]]) -> list[dict]:
@@ -75,11 +73,12 @@ def fuse(result_lists: list[list[dict]]) -> list[dict]:
     return [best[i] for i in order]
 
 
-def search(query: str, n_results: int = 4, mode: str = "hybrid") -> list[dict]:
-    dense = dense_hits(query, POOL)
+def search(query: str, n_results: int = 4, mode: str = "hybrid",
+           statuses: list[str] | None = None) -> list[dict]:
+    dense = dense_hits(query, POOL, statuses)
     if mode == "dense":
         return dense[:n_results]
-    merged = fuse([dense, keyword_hits(query, POOL)])
+    merged = fuse([dense, keyword_hits(query, POOL, statuses)])
     if RERANK:
         merged = rerank(query, merged[:RERANK_POOL])
     return merged[:n_results]

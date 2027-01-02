@@ -58,11 +58,11 @@ def group_sources(sources: list[dict]) -> list[dict]:
     return list(groups.values())
 
 
-def ask(question: str, use_llm: bool = True) -> dict:
+def ask(question: str, use_llm: bool = True, app: dict | None = None) -> dict:
     """Returns {"mode", "answer", "notice", "sources", "related"}.
     In answer mode, "sources" holds only the passages the answer cited."""
     question = question.strip()
-    hits = select_context(search(question, n_results=CANDIDATES))
+    hits = select_context(search(question, n_results=CANDIDATES, statuses=app.get("sources") if app else None))
     sources = make_sources(hits)
 
     def result(mode, answer=None, notice=None, used=None):
@@ -76,7 +76,7 @@ def ask(question: str, use_llm: bool = True) -> dict:
 
     if use_llm and llm_enabled():
         try:
-            text = generate(build_messages(question, hits))
+            text = generate(build_messages(question, hits, app))
             return result("answer", answer=text, used=cited_numbers(text))
         except LLMUnavailable as e:
             notice = (f"The AI writer is unavailable right now ({e}). "
